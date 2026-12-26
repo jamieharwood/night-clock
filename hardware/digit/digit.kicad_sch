@@ -1,0 +1,3344 @@
+(kicad_sch
+  (version 20231120)
+  (generator "nightclock")
+  (generator_version "8.0")
+  (uuid "5e0e05d5-9af7-424a-abaa-0a20cdc407af")
+  (paper "A1")
+  (title_block (title "Night Clock 2-digit RGB board") (date "2026-12-26") (rev "A") (company "Night Clock"))
+  (lib_symbols
+(symbol "power:GND"
+		(power)
+		(pin_numbers hide)
+		(pin_names
+			(offset 0) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "power:+3V3"
+		(power)
+		(pin_numbers hide)
+		(pin_names
+			(offset 0) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 0 3.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "+3V3_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+3V3_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "power:+5V"
+		(power)
+		(pin_numbers hide)
+		(pin_names
+			(offset 0) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 0 3.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "+5V_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "+5V_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers hide)
+		(pin_names
+			(offset 0) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+	)
+(symbol "Driver_LED:TLC5947DAP"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -13.97 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TLC5947DAP"
+			(at -13.97 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:HTSSOP-32-1EP_6.1x11mm_P0.65mm_EP5.2x11mm_Mask4.11x4.36mm_ThermalVias"
+			(at -13.97 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlc5947.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "24-Channel, 12-Bit PWM LED Driver, HTSSOP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "PWM LED driver HTSSOP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "HTSSOP*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TLC5947DAP_0_1"
+			(rectangle
+				(start -13.97 34.29)
+				(end 13.97 -31.75)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -35.56 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 17.78 180)
+				(length 3.81)
+				(name "OUT5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 15.24 180)
+				(length 3.81)
+				(name "OUT6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 12.7 180)
+				(length 3.81)
+				(name "OUT7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 10.16 180)
+				(length 3.81)
+				(name "OUT8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 7.62 180)
+				(length 3.81)
+				(name "OUT9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 5.08 180)
+				(length 3.81)
+				(name "OUT10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 2.54 180)
+				(length 3.81)
+				(name "OUT11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 0 180)
+				(length 3.81)
+				(name "OUT12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -2.54 180)
+				(length 3.81)
+				(name "OUT13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -5.08 180)
+				(length 3.81)
+				(name "OUT14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 5.08 0)
+				(length 3.81)
+				(name "BLANK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -7.62 180)
+				(length 3.81)
+				(name "OUT15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -10.16 180)
+				(length 3.81)
+				(name "OUT16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -12.7 180)
+				(length 3.81)
+				(name "OUT17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -15.24 180)
+				(length 3.81)
+				(name "OUT18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -17.78 180)
+				(length 3.81)
+				(name "OUT19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -20.32 180)
+				(length 3.81)
+				(name "OUT20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -22.86 180)
+				(length 3.81)
+				(name "OUT21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -25.4 180)
+				(length 3.81)
+				(name "OUT22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -27.94 180)
+				(length 3.81)
+				(name "OUT23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -17.78 -5.08 0)
+				(length 3.81)
+				(name "SOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 0 0)
+				(length 3.81)
+				(name "SCLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 2.54 0)
+				(length 3.81)
+				(name "XLAT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 7.62 0)
+				(length 3.81)
+				(name "IREF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 38.1 270)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -35.56 90)
+				(length 3.81)
+				(name "PowerPAD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 -2.54 0)
+				(length 3.81)
+				(name "SIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 30.48 180)
+				(length 3.81)
+				(name "OUT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 27.94 180)
+				(length 3.81)
+				(name "OUT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 25.4 180)
+				(length 3.81)
+				(name "OUT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 22.86 180)
+				(length 3.81)
+				(name "OUT3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 20.32 180)
+				(length 3.81)
+				(name "OUT4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "Device:C"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "Device:R"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "Connector_Generic:Conn_02x08_Odd_Even"
+		(pin_names
+			(offset 1.016) hide)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 1.27 10.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x08_Odd_Even"
+			(at 1.27 -12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_02x08_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 -10.033)
+				(end 0 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 8.89)
+				(end 3.81 -11.43)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start 3.81 -10.033)
+				(end 2.54 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -7.493)
+				(end 2.54 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -4.953)
+				(end 2.54 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 2.667)
+				(end 2.54 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 5.207)
+				(end 2.54 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 7.747)
+				(end 2.54 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 3.81)
+				(name "Pin_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -7.62 180)
+				(length 3.81)
+				(name "Pin_14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -10.16 0)
+				(length 3.81)
+				(name "Pin_15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -10.16 180)
+				(length 3.81)
+				(name "Pin_16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 7.62 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 5.08 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+(symbol "nightclock:LED_RGB_6"
+    (pin_names (offset 0.254))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "D" (at 0 6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "LED_RGB_6" (at 0 -6.35 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/5ebba391bf47a18e0067add065cb1da1.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (symbol "LED_RGB_6_0_1"
+      (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+    )
+    (symbol "LED_RGB_6_1_1"
+      (pin passive line (at -7.62 2.54 0) (length 2.54) (name "GA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at -7.62 0 0) (length 2.54) (name "RA" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at -7.62 -2.54 0) (length 2.54) (name "BA" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "BK" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 7.62 0 180) (length 2.54) (name "RK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 7.62 2.54 180) (length 2.54) (name "GK" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  )
+  (symbol (lib_id "Connector_Generic:Conn_02x08_Odd_Even") (at 39.37 80.01 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "73d42864-726d-4893-8abd-1c8de8cc009e")
+    (property "Reference" "J1" (at 39.37 74.93 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "BOARD_LINK" (at 39.37 85.09 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical" (at 39.37 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 39.37 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "J1") (unit 1))))
+  )
+  (wire (pts (xy 34.29 72.39) (xy 39.37 72.39)) (stroke (width 0) (type default)) (uuid "fa58ebe2-e50d-4561-a05c-f7a1ab369bed"))
+  (global_label "+5V" (shape input) (at 39.37 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6351b8c8-3c92-4341-b00c-bd5d59b0fbda"))
+  (wire (pts (xy 46.99 72.39) (xy 52.07 72.39)) (stroke (width 0) (type default)) (uuid "d9d42d4b-d91a-412f-a985-976e9ca1c14f"))
+  (global_label "GND" (shape input) (at 52.07 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "10f4a11d-5110-48e0-a88c-df3e5bc74083"))
+  (wire (pts (xy 34.29 74.93) (xy 39.37 74.93)) (stroke (width 0) (type default)) (uuid "e6c8f347-bd9e-43d1-8070-59b170b58743"))
+  (global_label "+3V3" (shape input) (at 39.37 74.93 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "eaed8b3d-5bb2-4f00-98d1-abdc3c191638"))
+  (wire (pts (xy 46.99 74.93) (xy 52.07 74.93)) (stroke (width 0) (type default)) (uuid "adc203e8-ef49-4f31-83f4-0a895f3b28c8"))
+  (global_label "GND" (shape input) (at 52.07 74.93 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "83119f86-83ba-4415-9f08-909e76dd354a"))
+  (wire (pts (xy 34.29 77.47) (xy 39.37 77.47)) (stroke (width 0) (type default)) (uuid "a8a413d5-6729-4218-9059-6319e40c10a5"))
+  (global_label "TLC_SIN" (shape input) (at 39.37 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "26bb4ef1-2d06-4029-8c7d-6ee913f32776"))
+  (wire (pts (xy 46.99 77.47) (xy 52.07 77.47)) (stroke (width 0) (type default)) (uuid "3bf67f08-6ff4-4e66-8a38-eb7f089b77a2"))
+  (global_label "TLC_SCLK" (shape input) (at 52.07 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f48155e9-e3dd-479f-81d7-4eb86224e142"))
+  (wire (pts (xy 34.29 80.01) (xy 39.37 80.01)) (stroke (width 0) (type default)) (uuid "1214209f-f869-49ec-af00-796cdc6e17f8"))
+  (global_label "TLC_XLAT" (shape input) (at 39.37 80.01 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9fd24079-4988-4e0d-b468-590b82bccf67"))
+  (wire (pts (xy 46.99 80.01) (xy 52.07 80.01)) (stroke (width 0) (type default)) (uuid "d7cf7bb8-90c2-41dd-89b3-355de9380be5"))
+  (global_label "TLC_BLANK" (shape input) (at 52.07 80.01 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2591e308-95c8-4994-b440-2d58cbd794a3"))
+  (wire (pts (xy 34.29 82.55) (xy 39.37 82.55)) (stroke (width 0) (type default)) (uuid "e249d38b-dc9d-45f5-a44a-cb19da784227"))
+  (global_label "TLC_SOUT" (shape input) (at 39.37 82.55 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d801bac8-ed1d-4642-a7aa-aa5cb45d32e0"))
+  (wire (pts (xy 46.99 82.55) (xy 52.07 82.55)) (stroke (width 0) (type default)) (uuid "b445afd4-4b29-4517-b758-682f2063373b"))
+  (global_label "GND" (shape input) (at 52.07 82.55 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f44a0a01-99b8-49e1-9039-958a22845bd8"))
+  (wire (pts (xy 34.29 85.09) (xy 39.37 85.09)) (stroke (width 0) (type default)) (uuid "460072d7-1809-4727-8aed-e7d3dd13d95d"))
+  (global_label "+5V" (shape input) (at 39.37 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "07f769e2-5956-4127-a87a-91ad3b6e21d8"))
+  (wire (pts (xy 46.99 85.09) (xy 52.07 85.09)) (stroke (width 0) (type default)) (uuid "89ac3460-5df2-46ad-9d82-293394ea5d3e"))
+  (global_label "GND" (shape input) (at 52.07 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d9d45d45-c305-4045-bdaa-941d35ce1dd5"))
+  (no_connect (at 34.29 87.63) (uuid "5118a6f7-5096-496f-bf40-6b8daadd5a20"))
+  (no_connect (at 46.99 87.63) (uuid "8276a89b-58df-4e4c-a0ed-592fbcb07a62"))
+  (no_connect (at 34.29 90.17) (uuid "f925461e-bc01-489d-bcc9-91e1c414e375"))
+  (no_connect (at 46.99 90.17) (uuid "1fa07110-76d9-4158-9267-9bf82236517b"))
+  (symbol (lib_id "Driver_LED:TLC5947DAP") (at 110.49 80.01 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f3ab8847-6cd5-4158-9538-01da7dbba805")
+    (property "Reference" "U1" (at 110.49 74.93 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TLC5947DAP" (at 110.49 85.09 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_SO:HTSSOP-32-1EP_6.1x11mm_P0.65mm_EP5.2x11mm_Mask4.11x4.36mm" (at 110.49 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 110.49 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "U1") (unit 1))))
+  )
+  (wire (pts (xy 107.95 115.57) (xy 102.87 115.57)) (stroke (width 0) (type default)) (uuid "3295512c-3e20-4a34-b877-53f5c5133319"))
+  (global_label "GND" (shape input) (at 102.87 115.57 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a00e2231-3525-411f-ac77-66b8d08b18a2"))
+  (wire (pts (xy 115.57 41.91) (xy 120.65 41.91)) (stroke (width 0) (type default)) (uuid "592a1ff8-0f9a-4364-a2ef-4f7c3713a9f4"))
+  (global_label "+3V3" (shape input) (at 120.65 41.91 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "70b03bff-7f92-4797-a776-3d4e5ed756c1"))
+  (wire (pts (xy 113.03 115.57) (xy 118.11 115.57)) (stroke (width 0) (type default)) (uuid "e6083130-9f3e-4ae4-a0b4-5bb62907c01e"))
+  (global_label "GND" (shape input) (at 118.11 115.57 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "945517da-185a-4c60-a742-b9f0ce9c213a"))
+  (wire (pts (xy 92.71 80.01) (xy 87.63 80.01)) (stroke (width 0) (type default)) (uuid "4ced2ff4-610b-432f-9aa3-3831fc929958"))
+  (global_label "TLC_SCLK" (shape input) (at 87.63 80.01 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a0c9281a-ea5e-43dd-921a-ee4da251172f"))
+  (wire (pts (xy 92.71 77.47) (xy 97.79 77.47)) (stroke (width 0) (type default)) (uuid "acabe26a-cf35-4076-83dc-71778bc4a2aa"))
+  (global_label "TLC_XLAT" (shape input) (at 97.79 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8bcb8a40-7fd6-4aa9-817b-4aa198c82b87"))
+  (wire (pts (xy 92.71 74.93) (xy 87.63 74.93)) (stroke (width 0) (type default)) (uuid "fafe2bed-3206-4c0d-ba78-85eecbc26b6b"))
+  (global_label "TLC_BLANK" (shape input) (at 87.63 74.93 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8a5ef19a-7b9c-4f50-a83c-1d84c2987733"))
+  (wire (pts (xy 92.71 82.55) (xy 87.63 82.55)) (stroke (width 0) (type default)) (uuid "a2445679-ba10-4adb-af3c-1107e49c1d39"))
+  (global_label "TLC_SIN" (shape input) (at 87.63 82.55 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a0a24b53-6b73-4aa8-94c7-f24de990e574"))
+  (wire (pts (xy 92.71 85.09) (xy 97.79 85.09)) (stroke (width 0) (type default)) (uuid "c54b4dea-8dc4-4e18-9293-304e2cc34d91"))
+  (global_label "TLC_MID" (shape input) (at 97.79 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7a62ec5b-de60-4b54-ba62-3f85d1046820"))
+  (symbol (lib_id "Device:R") (at 110.49 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7d15ef74-209b-4e5e-95de-7c2594c8aee4")
+    (property "Reference" "R1" (at 110.49 124.46 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "2.2k" (at 110.49 134.62 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 110.49 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 110.49 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "R1") (unit 1))))
+  )
+  (wire (pts (xy 110.49 125.73) (xy 105.41 125.73)) (stroke (width 0) (type default)) (uuid "fa3b5a2c-bc18-4099-afe4-f006b7144cd7"))
+  (global_label "GND" (shape input) (at 105.41 125.73 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "00c74c80-6b16-44f4-bb19-e9cd87d40703"))
+  (wire (pts (xy 110.49 133.35) (xy 115.57 133.35)) (stroke (width 0) (type default)) (uuid "81eed45e-72e2-4205-aad5-997b0ffe6c50"))
+  (global_label "IREF1" (shape input) (at 115.57 133.35 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "777473d1-2cbe-41e6-aba5-8d4efd1c0e18"))
+  (wire (pts (xy 92.71 72.39) (xy 97.79 72.39)) (stroke (width 0) (type default)) (uuid "8b4295db-e9e3-4e67-9916-966c3041dafd"))
+  (global_label "IREF1" (shape input) (at 97.79 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8c0cbdcc-6c48-4167-8fb4-42b3f69db9a9"))
+  (symbol (lib_id "Device:C") (at 134.62 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7f00cc52-45f0-4e96-b8f2-dbc6e28fdf71")
+    (property "Reference" "C1" (at 134.62 124.46 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100n" (at 134.62 134.62 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 134.62 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 134.62 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "C1") (unit 1))))
+  )
+  (wire (pts (xy 134.62 125.73) (xy 129.54 125.73)) (stroke (width 0) (type default)) (uuid "0e158a9d-2946-43e4-9074-9ec70141fa3f"))
+  (global_label "+3V3" (shape input) (at 129.54 125.73 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dadb288f-71dd-4bd1-b578-608f65340d60"))
+  (wire (pts (xy 134.62 133.35) (xy 139.70 133.35)) (stroke (width 0) (type default)) (uuid "2f196d55-fe1a-417b-a8fc-404326429bdb"))
+  (global_label "GND" (shape input) (at 139.70 133.35 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f2f21457-6339-4b18-9642-a3898a4ebf54"))
+  (symbol (lib_id "Driver_LED:TLC5947DAP") (at 199.39 80.01 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e6268f9e-8d86-42db-a8f9-414089103a45")
+    (property "Reference" "U2" (at 199.39 74.93 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TLC5947DAP" (at 199.39 85.09 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Package_SO:HTSSOP-32-1EP_6.1x11mm_P0.65mm_EP5.2x11mm_Mask4.11x4.36mm" (at 199.39 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 199.39 80.01 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "U2") (unit 1))))
+  )
+  (wire (pts (xy 196.85 115.57) (xy 191.77 115.57)) (stroke (width 0) (type default)) (uuid "5ac9df90-99bc-4d48-a3cc-cd2cd3d7e26d"))
+  (global_label "GND" (shape input) (at 191.77 115.57 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7f3c4ba1-8c84-4ebc-ab57-e8451791da20"))
+  (wire (pts (xy 204.47 41.91) (xy 209.55 41.91)) (stroke (width 0) (type default)) (uuid "693df2e9-d5d7-440f-8f01-4469fb2b33c8"))
+  (global_label "+3V3" (shape input) (at 209.55 41.91 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "894c491c-706b-4179-a2b6-56b2074b943d"))
+  (wire (pts (xy 201.93 115.57) (xy 207.01 115.57)) (stroke (width 0) (type default)) (uuid "5ba53bf7-b660-4fac-b364-630cdd5f2b7a"))
+  (global_label "GND" (shape input) (at 207.01 115.57 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "139fb96a-dce4-4893-b589-cdb2aa6ba532"))
+  (wire (pts (xy 181.61 80.01) (xy 176.53 80.01)) (stroke (width 0) (type default)) (uuid "86ef7db1-74f5-41a1-9292-a4a13f3c6ead"))
+  (global_label "TLC_SCLK" (shape input) (at 176.53 80.01 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d0a65bcf-46f0-4667-8016-60cef6d2dc2f"))
+  (wire (pts (xy 181.61 77.47) (xy 186.69 77.47)) (stroke (width 0) (type default)) (uuid "56030511-2e8f-43fd-884a-817118a342b3"))
+  (global_label "TLC_XLAT" (shape input) (at 186.69 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f2f634fe-02b5-4bd1-9c97-1445d2299129"))
+  (wire (pts (xy 181.61 74.93) (xy 176.53 74.93)) (stroke (width 0) (type default)) (uuid "b8394562-4468-4c7d-ad4e-36be08db2fd7"))
+  (global_label "TLC_BLANK" (shape input) (at 176.53 74.93 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0cbb1499-8dd0-48d6-ba45-6dde9b6b96ec"))
+  (wire (pts (xy 181.61 82.55) (xy 176.53 82.55)) (stroke (width 0) (type default)) (uuid "441fe12d-d929-4597-b571-ef56f7ff8f38"))
+  (global_label "TLC_MID" (shape input) (at 176.53 82.55 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91c58abb-2ffe-484a-900d-c311eacf5f7d"))
+  (wire (pts (xy 181.61 85.09) (xy 186.69 85.09)) (stroke (width 0) (type default)) (uuid "f2838980-1806-4cdf-8479-3cfb75e0b317"))
+  (global_label "TLC_SOUT" (shape input) (at 186.69 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0ce77ef5-b6fa-45b8-bb1e-af1e6265052d"))
+  (symbol (lib_id "Device:R") (at 199.39 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "422b40f9-7eff-4794-9532-bbca1372f905")
+    (property "Reference" "R2" (at 199.39 124.46 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "2.2k" (at 199.39 134.62 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 199.39 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 199.39 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "R2") (unit 1))))
+  )
+  (wire (pts (xy 199.39 125.73) (xy 194.31 125.73)) (stroke (width 0) (type default)) (uuid "e7ea3463-f00d-4d20-9968-fb335c2a4433"))
+  (global_label "GND" (shape input) (at 194.31 125.73 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "19e929f5-734c-4024-a80c-6357db27c98b"))
+  (wire (pts (xy 199.39 133.35) (xy 204.47 133.35)) (stroke (width 0) (type default)) (uuid "acb48b46-af79-4a2a-9598-29cc078ea0ce"))
+  (global_label "IREF2" (shape input) (at 204.47 133.35 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8b7220d7-11b5-4c9c-8da0-b71ce7ae8093"))
+  (wire (pts (xy 181.61 72.39) (xy 186.69 72.39)) (stroke (width 0) (type default)) (uuid "2b8996b1-e543-45b3-a183-6ae9a66dc528"))
+  (global_label "IREF2" (shape input) (at 186.69 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ea121b9b-6079-4652-bd2a-e7a4b0700fa7"))
+  (symbol (lib_id "Device:C") (at 224.79 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0233e8ba-9717-4d65-9907-1035e2bd61ec")
+    (property "Reference" "C2" (at 224.79 124.46 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "100n" (at 224.79 134.62 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 224.79 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 224.79 129.54 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "C2") (unit 1))))
+  )
+  (wire (pts (xy 224.79 125.73) (xy 219.71 125.73)) (stroke (width 0) (type default)) (uuid "e5fdc904-15a5-48de-9cee-380626381fbc"))
+  (global_label "+3V3" (shape input) (at 219.71 125.73 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f8dacc6e-2597-469a-9de9-abc5f4677534"))
+  (wire (pts (xy 224.79 133.35) (xy 229.87 133.35)) (stroke (width 0) (type default)) (uuid "30417b2b-497a-4f0a-8ee8-66011cdc4171"))
+  (global_label "GND" (shape input) (at 229.87 133.35 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c9e4b8ea-7621-42f7-8ffe-660113b2a9fa"))
+  (wire (pts (xy 128.27 49.53) (xy 133.35 49.53)) (stroke (width 0) (type default)) (uuid "c9bb29ad-f9a3-4741-979f-fdcfdc0bdd4a"))
+  (global_label "D0AR" (shape input) (at 133.35 49.53 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "312b9652-18ba-42dc-89c7-96523a0aabba"))
+  (wire (pts (xy 128.27 52.07) (xy 133.35 52.07)) (stroke (width 0) (type default)) (uuid "f698ea7e-67c6-4b7f-b868-b08c097ca89f"))
+  (global_label "D0AG" (shape input) (at 133.35 52.07 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "73797bc2-5387-4648-b1c3-cf7da06cb538"))
+  (wire (pts (xy 128.27 54.61) (xy 133.35 54.61)) (stroke (width 0) (type default)) (uuid "f7d6182c-e144-48bf-93e0-a62329c70e4f"))
+  (global_label "D0AB" (shape input) (at 133.35 54.61 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d8ec46a8-7ba4-4cb7-a240-27bfe8ab4c05"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 50.80 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "420a25ac-47ea-48e1-addf-712837d11ded")
+    (property "Reference" "D1" (at 50.80 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 50.80 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 50.80 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 50.80 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D1") (unit 1))))
+  )
+  (wire (pts (xy 43.18 200.66) (xy 38.10 200.66)) (stroke (width 0) (type default)) (uuid "16bdc2e9-d8fc-4621-adf9-290038b4fd7f"))
+  (global_label "+5V" (shape input) (at 38.10 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b161fe5c-b6cc-4dc6-a3ae-42501898c11f"))
+  (wire (pts (xy 43.18 203.20) (xy 38.10 203.20)) (stroke (width 0) (type default)) (uuid "b886206c-e6f2-497c-9a7e-f51366867656"))
+  (global_label "+5V" (shape input) (at 38.10 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "93555bab-bd73-47e9-960f-898b83fa28c6"))
+  (wire (pts (xy 43.18 205.74) (xy 38.10 205.74)) (stroke (width 0) (type default)) (uuid "d829331a-1412-4f24-ae8c-d4b800bb0611"))
+  (global_label "+5V" (shape input) (at 38.10 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4c7e11b9-b72c-4117-92a7-8d652f5f8066"))
+  (wire (pts (xy 58.42 200.66) (xy 63.50 200.66)) (stroke (width 0) (type default)) (uuid "25f2e8d2-8e2d-4f6b-b404-956427ecc752"))
+  (global_label "D0AG" (shape input) (at 63.50 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "04bfbc60-2113-4ff6-8cc8-8b84635344c6"))
+  (wire (pts (xy 58.42 203.20) (xy 63.50 203.20)) (stroke (width 0) (type default)) (uuid "3b4f3c13-7594-4b0b-a89d-152d8ec986f6"))
+  (global_label "D0AR" (shape input) (at 63.50 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "32b16205-4603-4334-a36b-b1f1774ed121"))
+  (wire (pts (xy 58.42 205.74) (xy 63.50 205.74)) (stroke (width 0) (type default)) (uuid "e8348a0c-0899-4e88-bbe8-14512e1276a1"))
+  (global_label "D0AB" (shape input) (at 63.50 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aa5f8159-c1af-43d1-a915-566c37e89df2"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 50.80 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "9daff1c2-fc9e-4dc7-9bcc-5ea11ff41455")
+    (property "Reference" "D2" (at 50.80 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 50.80 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 50.80 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 50.80 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D2") (unit 1))))
+  )
+  (wire (pts (xy 43.18 231.14) (xy 38.10 231.14)) (stroke (width 0) (type default)) (uuid "106936e3-2c62-4927-ae8f-4251c5965bd2"))
+  (global_label "+5V" (shape input) (at 38.10 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d5b4e5a2-2b57-4515-9ab4-7799316e9f99"))
+  (wire (pts (xy 43.18 233.68) (xy 38.10 233.68)) (stroke (width 0) (type default)) (uuid "86964d0e-ea19-4229-b3c3-8af08fdff0db"))
+  (global_label "+5V" (shape input) (at 38.10 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c2001755-e1e2-4286-a558-5074ccdb3185"))
+  (wire (pts (xy 43.18 236.22) (xy 38.10 236.22)) (stroke (width 0) (type default)) (uuid "825d693e-4eb6-4cd0-bd60-0c12349d9972"))
+  (global_label "+5V" (shape input) (at 38.10 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d9aeb94a-11bc-49f8-97d5-22e996adf65a"))
+  (wire (pts (xy 58.42 231.14) (xy 63.50 231.14)) (stroke (width 0) (type default)) (uuid "ff907cb1-a2e4-4616-9cdc-06c6b1518ed8"))
+  (global_label "D0AG" (shape input) (at 63.50 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aedbe725-c4ef-4d57-b468-0f6753983ac9"))
+  (wire (pts (xy 58.42 233.68) (xy 63.50 233.68)) (stroke (width 0) (type default)) (uuid "7de4516b-05b5-4c9b-9c7d-b50e3a87a30f"))
+  (global_label "D0AR" (shape input) (at 63.50 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d4d48288-c0fc-48d6-a980-41f4a5769194"))
+  (wire (pts (xy 58.42 236.22) (xy 63.50 236.22)) (stroke (width 0) (type default)) (uuid "f8ca992b-3f09-4644-a69b-453bffcd694a"))
+  (global_label "D0AB" (shape input) (at 63.50 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d2028481-506f-4ba8-8336-e4d8746e2687"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 50.80 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3fdb1023-10b7-4f3a-b22e-b233c9e94d83")
+    (property "Reference" "D3" (at 50.80 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 50.80 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 50.80 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 50.80 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D3") (unit 1))))
+  )
+  (wire (pts (xy 43.18 261.62) (xy 38.10 261.62)) (stroke (width 0) (type default)) (uuid "6e483345-f792-4781-aeba-d12e61d31d09"))
+  (global_label "+5V" (shape input) (at 38.10 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1bd4394d-7640-43d0-805a-80cb659811b3"))
+  (wire (pts (xy 43.18 264.16) (xy 38.10 264.16)) (stroke (width 0) (type default)) (uuid "e973d9a2-e330-410d-8aa6-2415953babea"))
+  (global_label "+5V" (shape input) (at 38.10 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e09fb76e-d367-4193-a6bc-375fe59c1775"))
+  (wire (pts (xy 43.18 266.70) (xy 38.10 266.70)) (stroke (width 0) (type default)) (uuid "fb0f5dee-abe6-4280-9fc4-6cfebf302c23"))
+  (global_label "+5V" (shape input) (at 38.10 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "389f47a9-9fbf-490b-b8bc-995aba3bcd21"))
+  (wire (pts (xy 58.42 261.62) (xy 63.50 261.62)) (stroke (width 0) (type default)) (uuid "9f6a3659-674f-4b08-adc5-1a9dd9af6377"))
+  (global_label "D0AG" (shape input) (at 63.50 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "82909eb6-53ab-458f-84b4-d6d14bbbf808"))
+  (wire (pts (xy 58.42 264.16) (xy 63.50 264.16)) (stroke (width 0) (type default)) (uuid "c972b809-26a7-4ffb-9a64-22fe1438271c"))
+  (global_label "D0AR" (shape input) (at 63.50 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5dd939da-2135-4b27-ae08-734f5a1ad799"))
+  (wire (pts (xy 58.42 266.70) (xy 63.50 266.70)) (stroke (width 0) (type default)) (uuid "7fca9520-34c3-46e6-9e29-1fce95a0e40a"))
+  (global_label "D0AB" (shape input) (at 63.50 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6b6fdb00-ddc7-436f-8762-f2212eb2c810"))
+  (wire (pts (xy 128.27 57.15) (xy 133.35 57.15)) (stroke (width 0) (type default)) (uuid "3438cf37-8778-4ca1-9613-ad54cc0274f9"))
+  (global_label "D0BR" (shape input) (at 133.35 57.15 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "05163a3a-133d-4ea4-8594-09b9d0fcceaa"))
+  (wire (pts (xy 128.27 59.69) (xy 133.35 59.69)) (stroke (width 0) (type default)) (uuid "c7afc734-b939-46ed-b77f-cc933619c4a6"))
+  (global_label "D0BG" (shape input) (at 133.35 59.69 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "258a8d8c-066a-4bc8-ba76-67c7644aef8e"))
+  (wire (pts (xy 128.27 62.23) (xy 133.35 62.23)) (stroke (width 0) (type default)) (uuid "5d7a16f2-bb92-4669-bb37-4d0b04d12217"))
+  (global_label "D0BB" (shape input) (at 133.35 62.23 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0f701725-7714-4981-8836-9feecd6ce804"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 81.28 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2ce5147b-5bfd-45e7-a503-e1e6dedc4f6c")
+    (property "Reference" "D4" (at 81.28 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 81.28 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 81.28 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 81.28 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D4") (unit 1))))
+  )
+  (wire (pts (xy 73.66 200.66) (xy 68.58 200.66)) (stroke (width 0) (type default)) (uuid "63fec6b3-af24-443d-870a-b7d6e32c8be8"))
+  (global_label "+5V" (shape input) (at 68.58 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "304f115d-142c-4531-90b6-91790d13ac99"))
+  (wire (pts (xy 73.66 203.20) (xy 68.58 203.20)) (stroke (width 0) (type default)) (uuid "86553147-6c46-4c96-9edc-f66fae5e463a"))
+  (global_label "+5V" (shape input) (at 68.58 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "420c79fa-383e-4682-98e0-bae1258b8553"))
+  (wire (pts (xy 73.66 205.74) (xy 68.58 205.74)) (stroke (width 0) (type default)) (uuid "0b89be0d-3064-49ad-9d02-a180a8e24c0b"))
+  (global_label "+5V" (shape input) (at 68.58 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9154d06b-beba-46e6-859c-46f41bf63c2f"))
+  (wire (pts (xy 88.90 200.66) (xy 93.98 200.66)) (stroke (width 0) (type default)) (uuid "08f73d94-eebb-455d-8302-228784560b8b"))
+  (global_label "D0BG" (shape input) (at 93.98 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3f73879e-65dc-45b4-9299-fa26f6905a65"))
+  (wire (pts (xy 88.90 203.20) (xy 93.98 203.20)) (stroke (width 0) (type default)) (uuid "29ad6ecb-d2b8-43fa-85ad-d8bcde8fa7d4"))
+  (global_label "D0BR" (shape input) (at 93.98 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "62772d03-335c-4fdc-a954-309e79add5f4"))
+  (wire (pts (xy 88.90 205.74) (xy 93.98 205.74)) (stroke (width 0) (type default)) (uuid "670f92a7-790e-4f2c-9c4a-fc61aaaf5be8"))
+  (global_label "D0BB" (shape input) (at 93.98 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bfe09cf6-ce87-4fd9-b4b0-6ab79f9c3227"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 81.28 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "a5b97db2-564d-4047-aa27-8a9760ef69de")
+    (property "Reference" "D5" (at 81.28 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 81.28 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 81.28 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 81.28 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D5") (unit 1))))
+  )
+  (wire (pts (xy 73.66 231.14) (xy 68.58 231.14)) (stroke (width 0) (type default)) (uuid "802c88fa-a91d-4427-91ff-c7a626d88f56"))
+  (global_label "+5V" (shape input) (at 68.58 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c2f6c44-45ad-4e57-a0ee-dbe760efb9ee"))
+  (wire (pts (xy 73.66 233.68) (xy 68.58 233.68)) (stroke (width 0) (type default)) (uuid "fd6e927f-04df-453a-b3c8-b58b240cce2d"))
+  (global_label "+5V" (shape input) (at 68.58 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "54789a4c-53e3-41cf-b63b-dac5d26079cf"))
+  (wire (pts (xy 73.66 236.22) (xy 68.58 236.22)) (stroke (width 0) (type default)) (uuid "f78569f8-a3dd-430e-bea7-efb3c5195732"))
+  (global_label "+5V" (shape input) (at 68.58 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f009b2fc-5f81-485b-bcd2-b36b6ba3e82d"))
+  (wire (pts (xy 88.90 231.14) (xy 93.98 231.14)) (stroke (width 0) (type default)) (uuid "62dfb3c1-2b22-465d-b676-f26642252afb"))
+  (global_label "D0BG" (shape input) (at 93.98 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "954d16ba-0766-4f04-9b99-4d115e78950b"))
+  (wire (pts (xy 88.90 233.68) (xy 93.98 233.68)) (stroke (width 0) (type default)) (uuid "5fe79a93-8f35-44e1-818b-d4ec74149a36"))
+  (global_label "D0BR" (shape input) (at 93.98 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ef54430-fac6-4952-a967-db7201a69f52"))
+  (wire (pts (xy 88.90 236.22) (xy 93.98 236.22)) (stroke (width 0) (type default)) (uuid "6f5f2fce-15c2-4107-a467-b84db72e785f"))
+  (global_label "D0BB" (shape input) (at 93.98 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f4e4ba2-4b55-4390-bc90-a5024f3ac834"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 81.28 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0f924269-b7a9-4840-bec8-3f6f65f16f8f")
+    (property "Reference" "D6" (at 81.28 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 81.28 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 81.28 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 81.28 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D6") (unit 1))))
+  )
+  (wire (pts (xy 73.66 261.62) (xy 68.58 261.62)) (stroke (width 0) (type default)) (uuid "4fbcd03d-c3c1-41a7-8012-a7fda4b631d9"))
+  (global_label "+5V" (shape input) (at 68.58 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2a7ada9c-703e-4485-88f9-f13d131ab5ef"))
+  (wire (pts (xy 73.66 264.16) (xy 68.58 264.16)) (stroke (width 0) (type default)) (uuid "8243154c-69e9-4c58-8fee-5ba418a9305d"))
+  (global_label "+5V" (shape input) (at 68.58 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0639fdf0-04b4-4cbf-ad19-5847da1ff65f"))
+  (wire (pts (xy 73.66 266.70) (xy 68.58 266.70)) (stroke (width 0) (type default)) (uuid "2b1d324e-00eb-4c00-bb6d-6cd82588b294"))
+  (global_label "+5V" (shape input) (at 68.58 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6ad65436-d042-4c90-acb5-7ac895195cc9"))
+  (wire (pts (xy 88.90 261.62) (xy 93.98 261.62)) (stroke (width 0) (type default)) (uuid "caaba45d-3c03-4988-9a00-f97e41816ce3"))
+  (global_label "D0BG" (shape input) (at 93.98 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d570ff9c-25dd-4059-a4e3-dc52de43960f"))
+  (wire (pts (xy 88.90 264.16) (xy 93.98 264.16)) (stroke (width 0) (type default)) (uuid "a6eed274-5f64-4246-a4fa-463e7f540891"))
+  (global_label "D0BR" (shape input) (at 93.98 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "119c6d56-4955-4ce1-b25a-28ee325d49c6"))
+  (wire (pts (xy 88.90 266.70) (xy 93.98 266.70)) (stroke (width 0) (type default)) (uuid "b7d53045-fbeb-4c74-a27f-884bae5c563b"))
+  (global_label "D0BB" (shape input) (at 93.98 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9e271fee-43eb-41c0-8d86-84b05f63bc9a"))
+  (wire (pts (xy 128.27 64.77) (xy 133.35 64.77)) (stroke (width 0) (type default)) (uuid "59e4914d-ac1c-4b4c-b7fb-2a805de17c25"))
+  (global_label "D0CR" (shape input) (at 133.35 64.77 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "48924c97-1c54-4956-b72f-218014042611"))
+  (wire (pts (xy 128.27 67.31) (xy 133.35 67.31)) (stroke (width 0) (type default)) (uuid "8a6f9fcb-2ddc-48a8-bfa0-a34ec0eb7837"))
+  (global_label "D0CG" (shape input) (at 133.35 67.31 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0a3c8178-6062-4b86-a0fc-69633d40bf69"))
+  (wire (pts (xy 128.27 69.85) (xy 133.35 69.85)) (stroke (width 0) (type default)) (uuid "d65248d7-8c69-487a-b94c-bbebc1482eec"))
+  (global_label "D0CB" (shape input) (at 133.35 69.85 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "486295fc-afc6-47a7-8618-dac7508cba60"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 111.76 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "9c38fa45-35d3-4b77-9db3-e84e152b6ebd")
+    (property "Reference" "D7" (at 111.76 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 111.76 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 111.76 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 111.76 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D7") (unit 1))))
+  )
+  (wire (pts (xy 104.14 200.66) (xy 99.06 200.66)) (stroke (width 0) (type default)) (uuid "4c9ec806-f225-4e4f-b0e5-487526b6c14a"))
+  (global_label "+5V" (shape input) (at 99.06 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3a51b4e9-3386-41d4-8619-e37e668d4f7e"))
+  (wire (pts (xy 104.14 203.20) (xy 99.06 203.20)) (stroke (width 0) (type default)) (uuid "fa6534bc-6fec-4c0f-9ca7-204398a4fc9a"))
+  (global_label "+5V" (shape input) (at 99.06 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4a36f55c-d49e-4b54-ad60-001e4713077f"))
+  (wire (pts (xy 104.14 205.74) (xy 99.06 205.74)) (stroke (width 0) (type default)) (uuid "36ff5a60-f1b9-4185-bce4-a920c230eb72"))
+  (global_label "+5V" (shape input) (at 99.06 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a61d103d-6754-4453-9215-841e3f5af9e9"))
+  (wire (pts (xy 119.38 200.66) (xy 124.46 200.66)) (stroke (width 0) (type default)) (uuid "19fd58eb-ea51-4427-8510-e75eb0978ece"))
+  (global_label "D0CG" (shape input) (at 124.46 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ff1a46b3-6650-45a6-a022-87ae2f13fa04"))
+  (wire (pts (xy 119.38 203.20) (xy 124.46 203.20)) (stroke (width 0) (type default)) (uuid "40ff5b3b-32f0-4ea2-908b-b076686fe68a"))
+  (global_label "D0CR" (shape input) (at 124.46 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91ade03f-6e5e-4141-9287-0d166ee7c8a2"))
+  (wire (pts (xy 119.38 205.74) (xy 124.46 205.74)) (stroke (width 0) (type default)) (uuid "26f55a7e-f1db-4edf-a093-ef88ec1ceb37"))
+  (global_label "D0CB" (shape input) (at 124.46 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6deb8a28-80ed-4f77-ad3f-b63f95aac485"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 111.76 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "6d6e7927-77d7-4d96-97ab-8ebace5da4e1")
+    (property "Reference" "D8" (at 111.76 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 111.76 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 111.76 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 111.76 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D8") (unit 1))))
+  )
+  (wire (pts (xy 104.14 231.14) (xy 99.06 231.14)) (stroke (width 0) (type default)) (uuid "99eac105-97be-4942-8021-2b039eb884db"))
+  (global_label "+5V" (shape input) (at 99.06 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "85d2f82d-f8e0-4f7c-a297-568314bdd0a6"))
+  (wire (pts (xy 104.14 233.68) (xy 99.06 233.68)) (stroke (width 0) (type default)) (uuid "9a7143fc-a225-4998-bde2-8e2c3b26433c"))
+  (global_label "+5V" (shape input) (at 99.06 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e85bef8e-3bd3-416c-9b87-365830667838"))
+  (wire (pts (xy 104.14 236.22) (xy 99.06 236.22)) (stroke (width 0) (type default)) (uuid "482ef786-b661-4329-be52-e9dab6d09ffa"))
+  (global_label "+5V" (shape input) (at 99.06 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "373b6546-1824-45eb-9ee0-097561e82c4a"))
+  (wire (pts (xy 119.38 231.14) (xy 124.46 231.14)) (stroke (width 0) (type default)) (uuid "ae727ce4-486c-475e-8cac-d48ade438c11"))
+  (global_label "D0CG" (shape input) (at 124.46 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ac64371f-b5c7-4a78-b933-eff00c7d2b8c"))
+  (wire (pts (xy 119.38 233.68) (xy 124.46 233.68)) (stroke (width 0) (type default)) (uuid "7a4ba9cc-b335-4030-b790-edcdbbe39a26"))
+  (global_label "D0CR" (shape input) (at 124.46 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "203ac68b-00ed-47a5-bf37-92699140bafe"))
+  (wire (pts (xy 119.38 236.22) (xy 124.46 236.22)) (stroke (width 0) (type default)) (uuid "97ed0e51-c162-45ea-984a-974ddc5a0b77"))
+  (global_label "D0CB" (shape input) (at 124.46 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f91d0afb-6245-4fc9-94ca-5aff240d2776"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 111.76 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "09f954d3-82e4-448f-b643-ffdb4641dc70")
+    (property "Reference" "D9" (at 111.76 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 111.76 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 111.76 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 111.76 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D9") (unit 1))))
+  )
+  (wire (pts (xy 104.14 261.62) (xy 99.06 261.62)) (stroke (width 0) (type default)) (uuid "454e5d5f-f3f8-4529-b93c-1b5a09bd2687"))
+  (global_label "+5V" (shape input) (at 99.06 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2ae17aa2-149b-45bd-a30c-8a146ba48172"))
+  (wire (pts (xy 104.14 264.16) (xy 99.06 264.16)) (stroke (width 0) (type default)) (uuid "979e00fd-5263-4410-9e22-56f5e12c9e33"))
+  (global_label "+5V" (shape input) (at 99.06 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d3c64f5d-561a-4387-94aa-b72d62a34480"))
+  (wire (pts (xy 104.14 266.70) (xy 99.06 266.70)) (stroke (width 0) (type default)) (uuid "e12c3680-7f1a-436b-9eed-8ad96ffd2b0c"))
+  (global_label "+5V" (shape input) (at 99.06 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8745b35e-23bb-453e-ad0b-cfb72437ab14"))
+  (wire (pts (xy 119.38 261.62) (xy 124.46 261.62)) (stroke (width 0) (type default)) (uuid "5dbda2f6-2e38-4fae-9f50-a3b0594e35a0"))
+  (global_label "D0CG" (shape input) (at 124.46 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c68aaa5d-858e-46e9-a186-ae6b7c10f199"))
+  (wire (pts (xy 119.38 264.16) (xy 124.46 264.16)) (stroke (width 0) (type default)) (uuid "3ec0c432-98e2-4f33-bf09-434aeb395dcc"))
+  (global_label "D0CR" (shape input) (at 124.46 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "05af3bca-e484-4600-a0e4-68c8941a4dab"))
+  (wire (pts (xy 119.38 266.70) (xy 124.46 266.70)) (stroke (width 0) (type default)) (uuid "11ea4f42-f31d-4093-bbcc-97e214e5edd6"))
+  (global_label "D0CB" (shape input) (at 124.46 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "528c9d5a-7651-4ff7-8767-2170da9b1096"))
+  (wire (pts (xy 128.27 72.39) (xy 133.35 72.39)) (stroke (width 0) (type default)) (uuid "e25f4c62-6ede-4850-b161-cebeae52bcd6"))
+  (global_label "D0DR" (shape input) (at 133.35 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ed13b977-d57a-4857-914f-cf34237d3f0b"))
+  (wire (pts (xy 128.27 74.93) (xy 133.35 74.93)) (stroke (width 0) (type default)) (uuid "35f20281-9aae-46da-a792-2a5b362f4529"))
+  (global_label "D0DG" (shape input) (at 133.35 74.93 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f091cd6c-9641-4652-aae4-75be057682b8"))
+  (wire (pts (xy 128.27 77.47) (xy 133.35 77.47)) (stroke (width 0) (type default)) (uuid "59304dc1-ef8b-43b9-b114-8226cf45be79"))
+  (global_label "D0DB" (shape input) (at 133.35 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "02fe3523-8f3e-432f-8715-58ad4f9f6380"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 142.24 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e8c5a5f4-a87e-4a2e-9da2-e8d684b2d3f4")
+    (property "Reference" "D10" (at 142.24 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 142.24 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 142.24 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 142.24 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D10") (unit 1))))
+  )
+  (wire (pts (xy 134.62 200.66) (xy 129.54 200.66)) (stroke (width 0) (type default)) (uuid "954f004e-3ae2-47e3-9f79-8bc6f1a825cc"))
+  (global_label "+5V" (shape input) (at 129.54 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0c085622-90cc-406f-b947-75b86134b960"))
+  (wire (pts (xy 134.62 203.20) (xy 129.54 203.20)) (stroke (width 0) (type default)) (uuid "397868ce-12dd-4758-a5f3-b3867ef60ff3"))
+  (global_label "+5V" (shape input) (at 129.54 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "491cecc7-73ab-43ab-984e-55d47c1b05d7"))
+  (wire (pts (xy 134.62 205.74) (xy 129.54 205.74)) (stroke (width 0) (type default)) (uuid "da607cc3-5785-4bd8-8b49-69482a4044a4"))
+  (global_label "+5V" (shape input) (at 129.54 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cc5c14c2-8d14-4620-9d38-53c6366f8ea1"))
+  (wire (pts (xy 149.86 200.66) (xy 154.94 200.66)) (stroke (width 0) (type default)) (uuid "b3050aec-6767-4703-9c6e-a6b2de1c2c34"))
+  (global_label "D0DG" (shape input) (at 154.94 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cda53c06-cb9b-44bf-bf17-bc4f06d096d5"))
+  (wire (pts (xy 149.86 203.20) (xy 154.94 203.20)) (stroke (width 0) (type default)) (uuid "cd896d60-2a95-45fb-a594-cbb203f3f05d"))
+  (global_label "D0DR" (shape input) (at 154.94 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "022ed805-acca-4eef-9862-34f9cbd65885"))
+  (wire (pts (xy 149.86 205.74) (xy 154.94 205.74)) (stroke (width 0) (type default)) (uuid "d641084e-9dbc-4471-bdb7-ff728ff4d9c4"))
+  (global_label "D0DB" (shape input) (at 154.94 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ba1d67f8-633b-402b-bf84-2a441dd8a761"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 142.24 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4d5adaad-cbbf-41fc-a784-5c7478de23cd")
+    (property "Reference" "D11" (at 142.24 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 142.24 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 142.24 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 142.24 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D11") (unit 1))))
+  )
+  (wire (pts (xy 134.62 231.14) (xy 129.54 231.14)) (stroke (width 0) (type default)) (uuid "6afa7199-0e62-4ff4-835f-d7af4cdd3445"))
+  (global_label "+5V" (shape input) (at 129.54 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "576fce54-afa6-4874-813c-6029c0cfa055"))
+  (wire (pts (xy 134.62 233.68) (xy 129.54 233.68)) (stroke (width 0) (type default)) (uuid "7239f34f-4bed-4c58-9275-9eee4ac39d4a"))
+  (global_label "+5V" (shape input) (at 129.54 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "79dc31de-1e3e-4e36-9fac-f70669c35118"))
+  (wire (pts (xy 134.62 236.22) (xy 129.54 236.22)) (stroke (width 0) (type default)) (uuid "7122abad-98f3-4467-968b-8b297cb336d7"))
+  (global_label "+5V" (shape input) (at 129.54 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f91d1483-1d55-4e40-9072-dcd0f6f0519a"))
+  (wire (pts (xy 149.86 231.14) (xy 154.94 231.14)) (stroke (width 0) (type default)) (uuid "1fb6339a-5103-4742-9095-a887987b3f31"))
+  (global_label "D0DG" (shape input) (at 154.94 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4f72e66b-ab13-4f1e-86fb-d94101387598"))
+  (wire (pts (xy 149.86 233.68) (xy 154.94 233.68)) (stroke (width 0) (type default)) (uuid "515b4308-6284-4bb1-bbc0-fb3c022636ed"))
+  (global_label "D0DR" (shape input) (at 154.94 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "29f331d0-266a-406d-8661-b21950b5e870"))
+  (wire (pts (xy 149.86 236.22) (xy 154.94 236.22)) (stroke (width 0) (type default)) (uuid "c5566877-bf08-4363-8494-3b536913eb2d"))
+  (global_label "D0DB" (shape input) (at 154.94 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "661b9868-bff6-4eac-9313-a6d41a732240"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 142.24 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "b3c96ed5-da00-4032-853d-55c309fb617b")
+    (property "Reference" "D12" (at 142.24 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 142.24 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 142.24 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 142.24 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D12") (unit 1))))
+  )
+  (wire (pts (xy 134.62 261.62) (xy 129.54 261.62)) (stroke (width 0) (type default)) (uuid "d6263b71-d405-4f61-b0f5-107186f5a99a"))
+  (global_label "+5V" (shape input) (at 129.54 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bf08e403-2f0e-499c-bbd6-e75de23b53d7"))
+  (wire (pts (xy 134.62 264.16) (xy 129.54 264.16)) (stroke (width 0) (type default)) (uuid "6281ca0c-ee6e-425b-83c7-62723d5f8e0d"))
+  (global_label "+5V" (shape input) (at 129.54 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "50971759-f425-49f2-aa6a-d0b593a3726b"))
+  (wire (pts (xy 134.62 266.70) (xy 129.54 266.70)) (stroke (width 0) (type default)) (uuid "98d1d321-5dcb-410c-8780-13e93d002659"))
+  (global_label "+5V" (shape input) (at 129.54 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fedf7c5c-7cfc-497b-b142-a3dbc1292e99"))
+  (wire (pts (xy 149.86 261.62) (xy 154.94 261.62)) (stroke (width 0) (type default)) (uuid "1effc4eb-3461-4f70-a699-bab2e9afc793"))
+  (global_label "D0DG" (shape input) (at 154.94 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "53c66efe-eac8-4a74-b6d4-933e4ab95072"))
+  (wire (pts (xy 149.86 264.16) (xy 154.94 264.16)) (stroke (width 0) (type default)) (uuid "2b03ff9e-8b99-45c0-8f05-af7962aa3095"))
+  (global_label "D0DR" (shape input) (at 154.94 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "38ee5a6c-fd74-4c61-8682-a92c92b3d6e8"))
+  (wire (pts (xy 149.86 266.70) (xy 154.94 266.70)) (stroke (width 0) (type default)) (uuid "253be412-5c59-435e-b864-21d9abf9295b"))
+  (global_label "D0DB" (shape input) (at 154.94 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1e992349-8e6b-49ec-90d9-9e24d4bab7a9"))
+  (wire (pts (xy 128.27 80.01) (xy 133.35 80.01)) (stroke (width 0) (type default)) (uuid "110c986c-ff3c-4e0c-a792-91e04dc16930"))
+  (global_label "D0ER" (shape input) (at 133.35 80.01 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8701e1da-986e-49d9-b199-26e29dd81bc1"))
+  (wire (pts (xy 128.27 82.55) (xy 133.35 82.55)) (stroke (width 0) (type default)) (uuid "74b97c60-b441-4e6a-a422-ac79ff12e01e"))
+  (global_label "D0EG" (shape input) (at 133.35 82.55 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1d697e3e-2599-4ee3-84a7-a8e72dcc4e26"))
+  (wire (pts (xy 128.27 85.09) (xy 133.35 85.09)) (stroke (width 0) (type default)) (uuid "3abc1072-5a2b-4473-8c72-e8bccee1f883"))
+  (global_label "D0EB" (shape input) (at 133.35 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e4bb934e-98fa-4d61-9163-26710250723a"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 172.72 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "339b539a-7ca6-49c6-a3e4-8199e55a5df9")
+    (property "Reference" "D13" (at 172.72 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 172.72 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 172.72 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 172.72 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D13") (unit 1))))
+  )
+  (wire (pts (xy 165.10 200.66) (xy 160.02 200.66)) (stroke (width 0) (type default)) (uuid "920a04c2-8a06-4971-b869-ec3f1da21c43"))
+  (global_label "+5V" (shape input) (at 160.02 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4fd7f575-8fc6-4e62-8e4e-57176d67556b"))
+  (wire (pts (xy 165.10 203.20) (xy 160.02 203.20)) (stroke (width 0) (type default)) (uuid "3e2c8d47-5056-486d-b387-64e7739b286f"))
+  (global_label "+5V" (shape input) (at 160.02 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c356e1f-2133-4a6a-8606-43ab00e99cc6"))
+  (wire (pts (xy 165.10 205.74) (xy 160.02 205.74)) (stroke (width 0) (type default)) (uuid "ed112bfa-423c-4083-9300-1deb8e45b5f0"))
+  (global_label "+5V" (shape input) (at 160.02 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "40759c2d-d4b0-417b-89ca-783c32232e96"))
+  (wire (pts (xy 180.34 200.66) (xy 185.42 200.66)) (stroke (width 0) (type default)) (uuid "3e1610cf-93b0-434b-b1e3-b03416b2894d"))
+  (global_label "D0EG" (shape input) (at 185.42 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f95e93a6-7075-4223-bcec-92732fd94105"))
+  (wire (pts (xy 180.34 203.20) (xy 185.42 203.20)) (stroke (width 0) (type default)) (uuid "f65eca56-f05d-4302-98c1-addd5c3ffff0"))
+  (global_label "D0ER" (shape input) (at 185.42 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "22e4d2fe-79a3-4a45-bf68-54ea6b5ac882"))
+  (wire (pts (xy 180.34 205.74) (xy 185.42 205.74)) (stroke (width 0) (type default)) (uuid "b1aeecce-7d93-4e7e-ba02-18c9df647517"))
+  (global_label "D0EB" (shape input) (at 185.42 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f64543f7-5cc6-4b23-847b-4fbd1485f68e"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 172.72 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f11ceac4-b33d-48e8-8599-5646661b7a80")
+    (property "Reference" "D14" (at 172.72 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 172.72 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 172.72 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 172.72 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D14") (unit 1))))
+  )
+  (wire (pts (xy 165.10 231.14) (xy 160.02 231.14)) (stroke (width 0) (type default)) (uuid "be135cb2-916e-40f4-bd9f-495799aaf637"))
+  (global_label "+5V" (shape input) (at 160.02 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5e33f1d2-a27d-4df7-bf8d-7999777ee9ee"))
+  (wire (pts (xy 165.10 233.68) (xy 160.02 233.68)) (stroke (width 0) (type default)) (uuid "b86d1afa-4071-4496-9b34-57b23ec8458a"))
+  (global_label "+5V" (shape input) (at 160.02 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "304854aa-5f42-4c00-8c82-e9cb26309453"))
+  (wire (pts (xy 165.10 236.22) (xy 160.02 236.22)) (stroke (width 0) (type default)) (uuid "e361293e-6288-4582-b525-de1dceffeb88"))
+  (global_label "+5V" (shape input) (at 160.02 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b98ce290-fd25-4e49-9713-fb601bbe1078"))
+  (wire (pts (xy 180.34 231.14) (xy 185.42 231.14)) (stroke (width 0) (type default)) (uuid "c302c9eb-1631-4bc7-bf25-2b8dd13675fe"))
+  (global_label "D0EG" (shape input) (at 185.42 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e724d797-4fd5-4180-be8b-65a8ac562170"))
+  (wire (pts (xy 180.34 233.68) (xy 185.42 233.68)) (stroke (width 0) (type default)) (uuid "c9010b67-fc57-43d5-aa6d-5a81f6812170"))
+  (global_label "D0ER" (shape input) (at 185.42 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b7a45f9-f455-4bca-9153-8dc348117985"))
+  (wire (pts (xy 180.34 236.22) (xy 185.42 236.22)) (stroke (width 0) (type default)) (uuid "d1d11ad6-c063-400e-8ed8-dcb23cb2928e"))
+  (global_label "D0EB" (shape input) (at 185.42 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e0387f7b-5fbb-415e-8535-490ab6665d19"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 172.72 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "c0c7950b-0fd1-4adc-b0e2-e884859fafc2")
+    (property "Reference" "D15" (at 172.72 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 172.72 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 172.72 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 172.72 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D15") (unit 1))))
+  )
+  (wire (pts (xy 165.10 261.62) (xy 160.02 261.62)) (stroke (width 0) (type default)) (uuid "14f686ba-5153-4600-954f-7a9791f1b0fb"))
+  (global_label "+5V" (shape input) (at 160.02 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "96ec7fd4-db16-44e9-a622-a4c73c997646"))
+  (wire (pts (xy 165.10 264.16) (xy 160.02 264.16)) (stroke (width 0) (type default)) (uuid "15cd62ab-4851-4e34-af22-c4780a3745ac"))
+  (global_label "+5V" (shape input) (at 160.02 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "71060cc4-5e1a-4a38-9728-21ab86a4eef5"))
+  (wire (pts (xy 165.10 266.70) (xy 160.02 266.70)) (stroke (width 0) (type default)) (uuid "9f16c6d0-279d-4743-9bc7-1179993bd95c"))
+  (global_label "+5V" (shape input) (at 160.02 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c62ea9d9-38ae-45d3-8cef-1208dc425cd0"))
+  (wire (pts (xy 180.34 261.62) (xy 185.42 261.62)) (stroke (width 0) (type default)) (uuid "b4da4baf-7f58-4fad-8828-123d1b0e78d9"))
+  (global_label "D0EG" (shape input) (at 185.42 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bb391300-867b-49e6-af26-d31202033dec"))
+  (wire (pts (xy 180.34 264.16) (xy 185.42 264.16)) (stroke (width 0) (type default)) (uuid "55ac7edf-cb40-48b6-9b47-a9f526703486"))
+  (global_label "D0ER" (shape input) (at 185.42 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2881aa28-9de5-4e79-bf2a-4baa51551c0f"))
+  (wire (pts (xy 180.34 266.70) (xy 185.42 266.70)) (stroke (width 0) (type default)) (uuid "6c7ab610-c8cf-4aa9-be1a-1e8b705c475b"))
+  (global_label "D0EB" (shape input) (at 185.42 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "61015830-9a5e-4b6f-98a4-d5d683d38993"))
+  (wire (pts (xy 128.27 87.63) (xy 133.35 87.63)) (stroke (width 0) (type default)) (uuid "d34d0969-bbb3-436f-8512-883955099e61"))
+  (global_label "D0FR" (shape input) (at 133.35 87.63 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "69b66ac5-698c-4e3b-889e-03d16ea1cd1e"))
+  (wire (pts (xy 128.27 90.17) (xy 133.35 90.17)) (stroke (width 0) (type default)) (uuid "0399575b-b0db-45c2-ba99-dd8ee171cea0"))
+  (global_label "D0FG" (shape input) (at 133.35 90.17 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4d1533f8-e744-4574-adc2-0f4c7ad0f445"))
+  (wire (pts (xy 128.27 92.71) (xy 133.35 92.71)) (stroke (width 0) (type default)) (uuid "41e9e7bf-31ed-4713-9ed8-e55db7dd3a03"))
+  (global_label "D0FB" (shape input) (at 133.35 92.71 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "480db321-81de-4d81-918a-9b364a2bfcad"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 203.20 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3022ae96-beb3-4088-bde9-133d8a949886")
+    (property "Reference" "D16" (at 203.20 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 203.20 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 203.20 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 203.20 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D16") (unit 1))))
+  )
+  (wire (pts (xy 195.58 200.66) (xy 190.50 200.66)) (stroke (width 0) (type default)) (uuid "29067ae1-a1fa-4d88-9807-031f0323f7c2"))
+  (global_label "+5V" (shape input) (at 190.50 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a8a8dccb-d92f-4cba-be21-b17289ccfd20"))
+  (wire (pts (xy 195.58 203.20) (xy 190.50 203.20)) (stroke (width 0) (type default)) (uuid "760fc409-b09b-4ea8-82d0-d07faa42ee72"))
+  (global_label "+5V" (shape input) (at 190.50 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "865e2db7-e6b1-4bc9-829e-bc45c65c2812"))
+  (wire (pts (xy 195.58 205.74) (xy 190.50 205.74)) (stroke (width 0) (type default)) (uuid "d6134a90-0f71-4f6c-99a4-bc299315680d"))
+  (global_label "+5V" (shape input) (at 190.50 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "929f28fc-690b-4025-91c8-8c30d80b19f4"))
+  (wire (pts (xy 210.82 200.66) (xy 215.90 200.66)) (stroke (width 0) (type default)) (uuid "a33294a2-d915-43ef-ab42-436236a755b8"))
+  (global_label "D0FG" (shape input) (at 215.90 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "85af99a3-e9ca-4cb9-a587-2e1065e302ba"))
+  (wire (pts (xy 210.82 203.20) (xy 215.90 203.20)) (stroke (width 0) (type default)) (uuid "58e176dc-1e73-480d-b1be-7dd42d2ea856"))
+  (global_label "D0FR" (shape input) (at 215.90 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6e1b28b7-8c7c-4e84-8a1e-dc2e0491a907"))
+  (wire (pts (xy 210.82 205.74) (xy 215.90 205.74)) (stroke (width 0) (type default)) (uuid "93c29d11-4a8c-457a-9de5-88e96a9d531c"))
+  (global_label "D0FB" (shape input) (at 215.90 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "59c8aee3-b8f3-4952-9bda-cb3f61acf164"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 203.20 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2625e1a8-ae2b-44d7-8367-40a111449367")
+    (property "Reference" "D17" (at 203.20 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 203.20 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 203.20 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 203.20 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D17") (unit 1))))
+  )
+  (wire (pts (xy 195.58 231.14) (xy 190.50 231.14)) (stroke (width 0) (type default)) (uuid "6dfa2f7e-ed4c-4e35-9685-1333e5dad9df"))
+  (global_label "+5V" (shape input) (at 190.50 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a88626e2-7e1f-40dd-9112-3a51159df5fd"))
+  (wire (pts (xy 195.58 233.68) (xy 190.50 233.68)) (stroke (width 0) (type default)) (uuid "6458a46f-ac16-46cc-b4c2-7882d783a07c"))
+  (global_label "+5V" (shape input) (at 190.50 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c68f3714-62cc-4a19-8791-9ece8fe50527"))
+  (wire (pts (xy 195.58 236.22) (xy 190.50 236.22)) (stroke (width 0) (type default)) (uuid "e773470f-7414-47ed-ab85-9c95cb87b98a"))
+  (global_label "+5V" (shape input) (at 190.50 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b1a109c1-479f-40a0-9adf-9d8b8f0bfd36"))
+  (wire (pts (xy 210.82 231.14) (xy 215.90 231.14)) (stroke (width 0) (type default)) (uuid "13b88881-695d-416f-a41d-3f4ccaeab395"))
+  (global_label "D0FG" (shape input) (at 215.90 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a9895874-7f14-4eee-a23d-4dee31cf661e"))
+  (wire (pts (xy 210.82 233.68) (xy 215.90 233.68)) (stroke (width 0) (type default)) (uuid "c7be7bff-4b77-45a6-9b3b-50cd864f194a"))
+  (global_label "D0FR" (shape input) (at 215.90 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aca371da-60e8-44af-b3c7-2a7a81e7a897"))
+  (wire (pts (xy 210.82 236.22) (xy 215.90 236.22)) (stroke (width 0) (type default)) (uuid "0f36aa9e-8909-4350-a7d1-79558db6dec0"))
+  (global_label "D0FB" (shape input) (at 215.90 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8fc9aefc-cd70-4fd5-9b29-328b401e9595"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 203.20 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "40cc86e1-21e6-49a8-9edc-bdc24ece9f79")
+    (property "Reference" "D18" (at 203.20 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 203.20 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 203.20 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 203.20 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D18") (unit 1))))
+  )
+  (wire (pts (xy 195.58 261.62) (xy 190.50 261.62)) (stroke (width 0) (type default)) (uuid "a0982eb8-826b-46b9-b2ef-1c6488d2ae4b"))
+  (global_label "+5V" (shape input) (at 190.50 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "11ab9ac0-8dfa-497c-ab67-467bd1cd93ab"))
+  (wire (pts (xy 195.58 264.16) (xy 190.50 264.16)) (stroke (width 0) (type default)) (uuid "60b44b39-afb9-4319-b526-93f6c4fbac11"))
+  (global_label "+5V" (shape input) (at 190.50 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "008411b1-d930-4865-93e4-8b3e9e638495"))
+  (wire (pts (xy 195.58 266.70) (xy 190.50 266.70)) (stroke (width 0) (type default)) (uuid "ad7cf7ba-b7f3-4c4a-9864-c6f853a256ce"))
+  (global_label "+5V" (shape input) (at 190.50 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "07de2b1e-1000-46c9-8055-3d5570574e44"))
+  (wire (pts (xy 210.82 261.62) (xy 215.90 261.62)) (stroke (width 0) (type default)) (uuid "a694b49c-fa7d-4bc0-a7ad-346f619d18f7"))
+  (global_label "D0FG" (shape input) (at 215.90 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4f944500-42c1-4b58-9618-bdd535445749"))
+  (wire (pts (xy 210.82 264.16) (xy 215.90 264.16)) (stroke (width 0) (type default)) (uuid "b62720f8-c09a-4e75-9bf8-d5a757fa4427"))
+  (global_label "D0FR" (shape input) (at 215.90 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8d51ab55-44e9-4fcf-b233-4bddff5657ea"))
+  (wire (pts (xy 210.82 266.70) (xy 215.90 266.70)) (stroke (width 0) (type default)) (uuid "1bf49738-6c86-43c5-b7d4-6094efc3a3d2"))
+  (global_label "D0FB" (shape input) (at 215.90 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2a429560-d624-4d3f-9d81-d6eee4197b4e"))
+  (wire (pts (xy 128.27 95.25) (xy 133.35 95.25)) (stroke (width 0) (type default)) (uuid "417233ff-9f82-4307-a3fc-dcbeeb30b588"))
+  (global_label "D0GR" (shape input) (at 133.35 95.25 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ae793831-de1f-4650-b3a6-a128cd14e6d6"))
+  (wire (pts (xy 128.27 97.79) (xy 133.35 97.79)) (stroke (width 0) (type default)) (uuid "e5b2bc00-3518-463d-9ca2-f1504a3979ad"))
+  (global_label "D0GG" (shape input) (at 133.35 97.79 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0c037326-9fb3-438e-b7ae-08573dfc79d6"))
+  (wire (pts (xy 128.27 100.33) (xy 133.35 100.33)) (stroke (width 0) (type default)) (uuid "010905ba-ad22-4b44-a75d-1ede5026539d"))
+  (global_label "D0GB" (shape input) (at 133.35 100.33 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0cb0f45d-fc80-4eac-afbb-de674c82f2a5"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 233.68 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2c0445f3-3d74-4f8a-bb64-c8ed0de70a76")
+    (property "Reference" "D19" (at 233.68 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 233.68 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 233.68 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 233.68 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D19") (unit 1))))
+  )
+  (wire (pts (xy 226.06 200.66) (xy 220.98 200.66)) (stroke (width 0) (type default)) (uuid "bbba3ce4-3ff3-4044-b47e-7e81f7f96a4a"))
+  (global_label "+5V" (shape input) (at 220.98 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "08312558-29fd-4e5c-bc6c-a6e5e4079e91"))
+  (wire (pts (xy 226.06 203.20) (xy 220.98 203.20)) (stroke (width 0) (type default)) (uuid "1fa38ee8-66e4-4e69-ae59-ba8ca1196857"))
+  (global_label "+5V" (shape input) (at 220.98 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d4b6ef58-0b63-4a79-a9e2-5cefd84725a5"))
+  (wire (pts (xy 226.06 205.74) (xy 220.98 205.74)) (stroke (width 0) (type default)) (uuid "d477936c-cbff-4ec2-911c-6b97f5f4f8fe"))
+  (global_label "+5V" (shape input) (at 220.98 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c5444889-b889-4447-9cf1-adf16fe4546a"))
+  (wire (pts (xy 241.30 200.66) (xy 246.38 200.66)) (stroke (width 0) (type default)) (uuid "b1bb50d4-52fc-4dfe-bfa7-cdcc9dba1326"))
+  (global_label "D0GG" (shape input) (at 246.38 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aebe9e9e-611d-4c45-b531-b3973696bd64"))
+  (wire (pts (xy 241.30 203.20) (xy 246.38 203.20)) (stroke (width 0) (type default)) (uuid "74746e8c-bf26-425f-acbb-a74e7e53c0d9"))
+  (global_label "D0GR" (shape input) (at 246.38 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7fcc438f-25b9-4076-b5e4-3018e81a4657"))
+  (wire (pts (xy 241.30 205.74) (xy 246.38 205.74)) (stroke (width 0) (type default)) (uuid "1242ff0a-732d-4a0f-86df-b8bd7ab55204"))
+  (global_label "D0GB" (shape input) (at 246.38 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e93a1acb-22f1-478d-8986-99817b99b2b9"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 233.68 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "228124c2-feb2-4ce7-9388-22dd760da5dc")
+    (property "Reference" "D20" (at 233.68 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 233.68 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 233.68 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 233.68 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D20") (unit 1))))
+  )
+  (wire (pts (xy 226.06 231.14) (xy 220.98 231.14)) (stroke (width 0) (type default)) (uuid "630e800a-0119-474f-bfa6-44abf2d2e909"))
+  (global_label "+5V" (shape input) (at 220.98 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7d4707f6-d749-468d-a63e-8f0f9d0a395a"))
+  (wire (pts (xy 226.06 233.68) (xy 220.98 233.68)) (stroke (width 0) (type default)) (uuid "67da0e84-c791-4a8f-b742-8f5ab9dfefc7"))
+  (global_label "+5V" (shape input) (at 220.98 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "14b3159f-73d3-4d33-a02d-93b43379e92b"))
+  (wire (pts (xy 226.06 236.22) (xy 220.98 236.22)) (stroke (width 0) (type default)) (uuid "dbe10457-0842-4563-807a-56455bc997c5"))
+  (global_label "+5V" (shape input) (at 220.98 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "44b67a87-c404-4f8d-8ab9-7661416f0152"))
+  (wire (pts (xy 241.30 231.14) (xy 246.38 231.14)) (stroke (width 0) (type default)) (uuid "7e68ff28-84e4-4b8d-9bf2-bfc75b21a93b"))
+  (global_label "D0GG" (shape input) (at 246.38 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "959352de-7da7-4210-90bd-ac0159e39334"))
+  (wire (pts (xy 241.30 233.68) (xy 246.38 233.68)) (stroke (width 0) (type default)) (uuid "bdfed3d7-9688-4433-a3db-b5443730ca1f"))
+  (global_label "D0GR" (shape input) (at 246.38 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "39ce0d72-92b6-41fd-94e0-a469b492a745"))
+  (wire (pts (xy 241.30 236.22) (xy 246.38 236.22)) (stroke (width 0) (type default)) (uuid "8e7df96f-31b9-4423-9420-4df3f46c1c44"))
+  (global_label "D0GB" (shape input) (at 246.38 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e3b76856-5abf-4187-bdef-478445c8cf5b"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 233.68 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "c0b434b9-e994-4a7f-b5b4-d6fccba0d5b4")
+    (property "Reference" "D21" (at 233.68 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 233.68 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 233.68 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 233.68 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D21") (unit 1))))
+  )
+  (wire (pts (xy 226.06 261.62) (xy 220.98 261.62)) (stroke (width 0) (type default)) (uuid "efcbe248-7d95-4789-b2b7-adfb2664f293"))
+  (global_label "+5V" (shape input) (at 220.98 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "90422500-785e-4568-9653-fafb0c3dc79a"))
+  (wire (pts (xy 226.06 264.16) (xy 220.98 264.16)) (stroke (width 0) (type default)) (uuid "0e2c7a35-8818-4e4d-9c80-24c09e6fd806"))
+  (global_label "+5V" (shape input) (at 220.98 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0455a167-4381-4323-a6ce-3d8a40f3d06d"))
+  (wire (pts (xy 226.06 266.70) (xy 220.98 266.70)) (stroke (width 0) (type default)) (uuid "eb8959ca-ed47-48a2-bb13-8615e3f6ee6b"))
+  (global_label "+5V" (shape input) (at 220.98 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a458d66c-814d-47ed-98bc-2bcd3358bb41"))
+  (wire (pts (xy 241.30 261.62) (xy 246.38 261.62)) (stroke (width 0) (type default)) (uuid "7b907f99-df23-4ad5-9a10-501523b35aee"))
+  (global_label "D0GG" (shape input) (at 246.38 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "610efd4e-8209-4959-9d9d-0ff2e52dc80e"))
+  (wire (pts (xy 241.30 264.16) (xy 246.38 264.16)) (stroke (width 0) (type default)) (uuid "db9fff58-f244-4023-819e-975f74e9b37a"))
+  (global_label "D0GR" (shape input) (at 246.38 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ef1d3a13-db5f-4e0d-a15d-7e97511a2d80"))
+  (wire (pts (xy 241.30 266.70) (xy 246.38 266.70)) (stroke (width 0) (type default)) (uuid "21bca64f-1fe4-4f87-840c-0b646418b440"))
+  (global_label "D0GB" (shape input) (at 246.38 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b71b5412-1203-47f1-aee8-adaf085c1da4"))
+  (no_connect (at 128.27 102.87) (uuid "248832db-44cd-4b61-b16d-6fd0dc312c07"))
+  (no_connect (at 128.27 105.41) (uuid "4de58fc4-a078-41f8-a5ec-c00c07d8b6e8"))
+  (no_connect (at 128.27 107.95) (uuid "50bef5ca-ac9c-45be-99db-28afab14fa67"))
+  (wire (pts (xy 217.17 49.53) (xy 222.25 49.53)) (stroke (width 0) (type default)) (uuid "6f2196e5-b33c-4c61-9ebd-47c05e97cd68"))
+  (global_label "D1AR" (shape input) (at 222.25 49.53 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bf013cdd-f7c2-4f99-ae75-23c9254527f8"))
+  (wire (pts (xy 217.17 52.07) (xy 222.25 52.07)) (stroke (width 0) (type default)) (uuid "368cfdff-f4b1-478c-91c8-eafdd0c6cbf1"))
+  (global_label "D1AG" (shape input) (at 222.25 52.07 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94780e35-e716-4baa-92d7-1205585cfc6f"))
+  (wire (pts (xy 217.17 54.61) (xy 222.25 54.61)) (stroke (width 0) (type default)) (uuid "fa7f8d1f-0750-4ca6-a491-4c50d4a586ad"))
+  (global_label "D1AB" (shape input) (at 222.25 54.61 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "50b8ed07-aea5-453e-8013-a034f662fd61"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 304.80 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "170f1883-32f8-41ee-9caf-263c8247a1cf")
+    (property "Reference" "D22" (at 304.80 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 304.80 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 304.80 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 304.80 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D22") (unit 1))))
+  )
+  (wire (pts (xy 297.18 200.66) (xy 292.10 200.66)) (stroke (width 0) (type default)) (uuid "4565e815-8a3d-4e2b-82b0-807fbea1c648"))
+  (global_label "+5V" (shape input) (at 292.10 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3f66671c-8350-4c61-9865-0fa109c41172"))
+  (wire (pts (xy 297.18 203.20) (xy 292.10 203.20)) (stroke (width 0) (type default)) (uuid "4808ca5d-3faa-49c1-998e-45cd14619c83"))
+  (global_label "+5V" (shape input) (at 292.10 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e8e30921-bd2e-491c-a8d5-cff4feab8909"))
+  (wire (pts (xy 297.18 205.74) (xy 292.10 205.74)) (stroke (width 0) (type default)) (uuid "31c07ed8-5538-4749-b2a3-60386f48107b"))
+  (global_label "+5V" (shape input) (at 292.10 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dab416a5-a760-470e-8eee-2121f9f4594e"))
+  (wire (pts (xy 312.42 200.66) (xy 317.50 200.66)) (stroke (width 0) (type default)) (uuid "7d686699-a9db-4838-b6bb-4b4e742261d6"))
+  (global_label "D1AG" (shape input) (at 317.50 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b63d839-69fd-44ce-ba49-855c92e860f3"))
+  (wire (pts (xy 312.42 203.20) (xy 317.50 203.20)) (stroke (width 0) (type default)) (uuid "13d94fb4-fd1b-4562-ba6d-9bda43ce8029"))
+  (global_label "D1AR" (shape input) (at 317.50 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "85e03492-9dde-4905-ab7c-d69f63db6bd2"))
+  (wire (pts (xy 312.42 205.74) (xy 317.50 205.74)) (stroke (width 0) (type default)) (uuid "6e4305ea-bea5-4ce4-8a0d-7384978f73b1"))
+  (global_label "D1AB" (shape input) (at 317.50 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "eb53c045-20ff-4909-b30c-3728de3eb86e"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 304.80 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0b8a13fb-ad72-4849-98d0-1ac0cc46a04f")
+    (property "Reference" "D23" (at 304.80 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 304.80 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 304.80 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 304.80 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D23") (unit 1))))
+  )
+  (wire (pts (xy 297.18 231.14) (xy 292.10 231.14)) (stroke (width 0) (type default)) (uuid "71925a88-ac88-4f9d-951e-ff14e75ecbe9"))
+  (global_label "+5V" (shape input) (at 292.10 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8e1cfbc3-d5bc-4519-9d3f-d93c68ab8ad1"))
+  (wire (pts (xy 297.18 233.68) (xy 292.10 233.68)) (stroke (width 0) (type default)) (uuid "8f267b13-8bda-4056-96f1-e816b89ca040"))
+  (global_label "+5V" (shape input) (at 292.10 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b1218cda-6850-457e-9bfe-ecd0357344ba"))
+  (wire (pts (xy 297.18 236.22) (xy 292.10 236.22)) (stroke (width 0) (type default)) (uuid "057eb6c7-5d4f-45cc-9f77-07f29482902f"))
+  (global_label "+5V" (shape input) (at 292.10 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "218d85cf-50f1-4068-81d3-489c55afdadb"))
+  (wire (pts (xy 312.42 231.14) (xy 317.50 231.14)) (stroke (width 0) (type default)) (uuid "b647ddc0-9e56-4dea-9583-bc2aa8260e3c"))
+  (global_label "D1AG" (shape input) (at 317.50 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0858c599-fcde-4470-b280-dad0458f2de9"))
+  (wire (pts (xy 312.42 233.68) (xy 317.50 233.68)) (stroke (width 0) (type default)) (uuid "8009baa3-3658-4645-a0c7-aafcbca31023"))
+  (global_label "D1AR" (shape input) (at 317.50 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a41f81cb-e36e-4d3a-b428-8cc23c47e28c"))
+  (wire (pts (xy 312.42 236.22) (xy 317.50 236.22)) (stroke (width 0) (type default)) (uuid "0b075c7c-58d8-46a3-a741-0dd31a127575"))
+  (global_label "D1AB" (shape input) (at 317.50 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3d64cd13-4d0c-41d8-9d16-771e8047067b"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 304.80 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e4346d49-ba70-4aa0-a209-d68b15e2f348")
+    (property "Reference" "D24" (at 304.80 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 304.80 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 304.80 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 304.80 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D24") (unit 1))))
+  )
+  (wire (pts (xy 297.18 261.62) (xy 292.10 261.62)) (stroke (width 0) (type default)) (uuid "e2a9a179-787e-4df1-b2f6-4412c46c6862"))
+  (global_label "+5V" (shape input) (at 292.10 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b419a478-dfde-463e-b1f4-a7585bae87f8"))
+  (wire (pts (xy 297.18 264.16) (xy 292.10 264.16)) (stroke (width 0) (type default)) (uuid "d4276864-191d-4e06-9a59-145d8700fd51"))
+  (global_label "+5V" (shape input) (at 292.10 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d97d24c7-601b-4586-b59d-56dcf8cdc7d5"))
+  (wire (pts (xy 297.18 266.70) (xy 292.10 266.70)) (stroke (width 0) (type default)) (uuid "6b5e750e-a96c-4126-bd94-88aa994bac0b"))
+  (global_label "+5V" (shape input) (at 292.10 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "90d5be1f-361b-4cbd-b1b6-f3e78dd8e711"))
+  (wire (pts (xy 312.42 261.62) (xy 317.50 261.62)) (stroke (width 0) (type default)) (uuid "a123956a-984d-44df-beee-72efa160481b"))
+  (global_label "D1AG" (shape input) (at 317.50 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c2b4f08a-4670-4252-ad33-5133a0def9a5"))
+  (wire (pts (xy 312.42 264.16) (xy 317.50 264.16)) (stroke (width 0) (type default)) (uuid "d0748a88-9744-495a-b872-cf56f7c9da80"))
+  (global_label "D1AR" (shape input) (at 317.50 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1fc83682-1284-4dd8-a4d8-a7599e180d64"))
+  (wire (pts (xy 312.42 266.70) (xy 317.50 266.70)) (stroke (width 0) (type default)) (uuid "c01f421d-3ab1-458a-9433-5bdd826e1360"))
+  (global_label "D1AB" (shape input) (at 317.50 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e7e709d3-779a-4b97-82f7-12bc391e4038"))
+  (wire (pts (xy 217.17 57.15) (xy 222.25 57.15)) (stroke (width 0) (type default)) (uuid "1636cb35-424d-4ff0-b8fb-ed793a685404"))
+  (global_label "D1BR" (shape input) (at 222.25 57.15 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fb1e6a27-457d-4855-a4de-8004860a7c73"))
+  (wire (pts (xy 217.17 59.69) (xy 222.25 59.69)) (stroke (width 0) (type default)) (uuid "3b3ce693-e334-42d9-82b9-f90826768d2d"))
+  (global_label "D1BG" (shape input) (at 222.25 59.69 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e75ee217-cee1-4f6b-adba-be7f8c0ec08e"))
+  (wire (pts (xy 217.17 62.23) (xy 222.25 62.23)) (stroke (width 0) (type default)) (uuid "adfcd78a-b6cf-4ad0-8ec3-9143b7dfc19c"))
+  (global_label "D1BB" (shape input) (at 222.25 62.23 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "48fe69eb-b6ca-47e0-9623-0bdd79a45720"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 335.28 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d7d3e3a0-0770-43ef-97b9-2720fb9cb34e")
+    (property "Reference" "D25" (at 335.28 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 335.28 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 335.28 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 335.28 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D25") (unit 1))))
+  )
+  (wire (pts (xy 327.66 200.66) (xy 322.58 200.66)) (stroke (width 0) (type default)) (uuid "920563f3-2076-4ef7-8851-6de72e6e3b15"))
+  (global_label "+5V" (shape input) (at 322.58 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0a9ad123-7a8c-4e43-a1e0-4557fb7b6c2b"))
+  (wire (pts (xy 327.66 203.20) (xy 322.58 203.20)) (stroke (width 0) (type default)) (uuid "98e0d27a-d5c3-45bd-b3e5-28fee1cc50e5"))
+  (global_label "+5V" (shape input) (at 322.58 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a2f41539-23b8-4a5d-804c-181a65ed5673"))
+  (wire (pts (xy 327.66 205.74) (xy 322.58 205.74)) (stroke (width 0) (type default)) (uuid "d56c18ad-87a9-4bb1-ac83-6786db034559"))
+  (global_label "+5V" (shape input) (at 322.58 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0360affa-fb48-411e-9732-f2d46bf08706"))
+  (wire (pts (xy 342.90 200.66) (xy 347.98 200.66)) (stroke (width 0) (type default)) (uuid "47b4cd12-b69c-48cf-ab5b-7bd7d2951224"))
+  (global_label "D1BG" (shape input) (at 347.98 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bb093043-6c1f-42e4-a853-2013c2e5b822"))
+  (wire (pts (xy 342.90 203.20) (xy 347.98 203.20)) (stroke (width 0) (type default)) (uuid "a692e3fa-6302-4e1a-9547-25e1c9ea10ac"))
+  (global_label "D1BR" (shape input) (at 347.98 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7db4fa2b-f6b5-4de6-a798-c724153fb064"))
+  (wire (pts (xy 342.90 205.74) (xy 347.98 205.74)) (stroke (width 0) (type default)) (uuid "677367c8-8df4-4017-9b78-3ea744d4ad2e"))
+  (global_label "D1BB" (shape input) (at 347.98 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5749c23a-5974-40cd-b725-a2c0c5b07c6f"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 335.28 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "00d42b9c-743c-4031-90cb-65603fe8c82f")
+    (property "Reference" "D26" (at 335.28 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 335.28 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 335.28 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 335.28 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D26") (unit 1))))
+  )
+  (wire (pts (xy 327.66 231.14) (xy 322.58 231.14)) (stroke (width 0) (type default)) (uuid "8614f203-1a0c-47e1-be6c-aaaf21651e88"))
+  (global_label "+5V" (shape input) (at 322.58 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5a149eab-07ec-43c9-9acb-af0f2a794f2e"))
+  (wire (pts (xy 327.66 233.68) (xy 322.58 233.68)) (stroke (width 0) (type default)) (uuid "9055f9a2-8562-47af-bb5f-89f75c5d86bb"))
+  (global_label "+5V" (shape input) (at 322.58 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6faa92a9-8352-4833-81de-e1eb6c12d59c"))
+  (wire (pts (xy 327.66 236.22) (xy 322.58 236.22)) (stroke (width 0) (type default)) (uuid "2b6853a5-1838-4e46-9cbb-1e8bcc1857f2"))
+  (global_label "+5V" (shape input) (at 322.58 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ab52f5f9-4895-4d88-a271-001939a0cc14"))
+  (wire (pts (xy 342.90 231.14) (xy 347.98 231.14)) (stroke (width 0) (type default)) (uuid "6fdd703e-7de7-4188-b29c-e917d91a1202"))
+  (global_label "D1BG" (shape input) (at 347.98 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3b2587f3-3dbb-4030-8c4f-05992b4d63a5"))
+  (wire (pts (xy 342.90 233.68) (xy 347.98 233.68)) (stroke (width 0) (type default)) (uuid "b964eac3-12f7-4457-b275-23f085cd3fdf"))
+  (global_label "D1BR" (shape input) (at 347.98 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "704febbd-d71b-42b2-9046-c262cf756eb0"))
+  (wire (pts (xy 342.90 236.22) (xy 347.98 236.22)) (stroke (width 0) (type default)) (uuid "04b7d609-14d7-4e0b-a6bd-935673fe5a05"))
+  (global_label "D1BB" (shape input) (at 347.98 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "06712df0-77d6-4133-8ad0-1b8c47c51f79"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 335.28 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3c505c2d-a85d-416b-a50e-500728657143")
+    (property "Reference" "D27" (at 335.28 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 335.28 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 335.28 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 335.28 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D27") (unit 1))))
+  )
+  (wire (pts (xy 327.66 261.62) (xy 322.58 261.62)) (stroke (width 0) (type default)) (uuid "2071ff2e-b359-433e-bfa8-e7e858aef76b"))
+  (global_label "+5V" (shape input) (at 322.58 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a4f05352-227c-42ec-b5ea-9ecd180c3c28"))
+  (wire (pts (xy 327.66 264.16) (xy 322.58 264.16)) (stroke (width 0) (type default)) (uuid "4fed2b25-e8f0-4808-aabe-5c8c4e21a91a"))
+  (global_label "+5V" (shape input) (at 322.58 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5f46d0a5-d2bb-4610-baf9-de7fb8920479"))
+  (wire (pts (xy 327.66 266.70) (xy 322.58 266.70)) (stroke (width 0) (type default)) (uuid "02ad21aa-b160-4213-a6e0-1c6b44c11193"))
+  (global_label "+5V" (shape input) (at 322.58 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d0c5ead5-498a-490c-92b4-94d771cad621"))
+  (wire (pts (xy 342.90 261.62) (xy 347.98 261.62)) (stroke (width 0) (type default)) (uuid "471a7e83-1623-407e-824c-e726d93b4a83"))
+  (global_label "D1BG" (shape input) (at 347.98 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "52478657-00ae-484c-878c-bd85ad3c0e73"))
+  (wire (pts (xy 342.90 264.16) (xy 347.98 264.16)) (stroke (width 0) (type default)) (uuid "723946ac-ce20-4d0d-a32b-a0aef9c8240d"))
+  (global_label "D1BR" (shape input) (at 347.98 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "95b9122a-7302-4bd1-9524-b1e4b38b8230"))
+  (wire (pts (xy 342.90 266.70) (xy 347.98 266.70)) (stroke (width 0) (type default)) (uuid "d3c63fdb-37e7-4245-acda-4847d3a52b10"))
+  (global_label "D1BB" (shape input) (at 347.98 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "74eda31c-b09d-4fb8-9ea5-18d30b12210b"))
+  (wire (pts (xy 217.17 64.77) (xy 222.25 64.77)) (stroke (width 0) (type default)) (uuid "0a0fc1e4-e57d-4992-9002-998d3009aaad"))
+  (global_label "D1CR" (shape input) (at 222.25 64.77 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9aaf283d-0389-44e2-8f4a-1dde85212652"))
+  (wire (pts (xy 217.17 67.31) (xy 222.25 67.31)) (stroke (width 0) (type default)) (uuid "5c6ff348-4bc9-4c54-9df5-925335f0a4ab"))
+  (global_label "D1CG" (shape input) (at 222.25 67.31 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cfee4ec8-9045-4e81-863d-536644022f4b"))
+  (wire (pts (xy 217.17 69.85) (xy 222.25 69.85)) (stroke (width 0) (type default)) (uuid "2c717b7a-459d-410a-8f6c-5738be5781ab"))
+  (global_label "D1CB" (shape input) (at 222.25 69.85 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0f4a0a19-123b-4032-adb8-694f4958391d"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 365.76 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "b5db7180-e83d-400f-95e6-1bacf4aafedf")
+    (property "Reference" "D28" (at 365.76 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 365.76 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 365.76 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 365.76 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D28") (unit 1))))
+  )
+  (wire (pts (xy 358.14 200.66) (xy 353.06 200.66)) (stroke (width 0) (type default)) (uuid "8cd80a12-1703-4465-ba8a-ca4ba8a6633e"))
+  (global_label "+5V" (shape input) (at 353.06 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "faf2e96f-7ee5-4597-b498-49bdb452cb55"))
+  (wire (pts (xy 358.14 203.20) (xy 353.06 203.20)) (stroke (width 0) (type default)) (uuid "578caeec-3a66-419a-8fe7-c0a908c5e966"))
+  (global_label "+5V" (shape input) (at 353.06 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0861e85d-00ca-4547-b72c-cb44f1d0fbae"))
+  (wire (pts (xy 358.14 205.74) (xy 353.06 205.74)) (stroke (width 0) (type default)) (uuid "7229b09e-09b2-4dde-b15b-d1fdcf9ac5b1"))
+  (global_label "+5V" (shape input) (at 353.06 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5dcdbf2c-8b60-437d-a3fd-9d2e5a023dd7"))
+  (wire (pts (xy 373.38 200.66) (xy 378.46 200.66)) (stroke (width 0) (type default)) (uuid "fbe06664-6589-4331-a804-a4060e07be89"))
+  (global_label "D1CG" (shape input) (at 378.46 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0262dc58-4c87-4bc3-8721-b1a49a1fddcd"))
+  (wire (pts (xy 373.38 203.20) (xy 378.46 203.20)) (stroke (width 0) (type default)) (uuid "d2266c10-8b0d-4b07-b70a-0cc1b956abe4"))
+  (global_label "D1CR" (shape input) (at 378.46 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d27494dd-ee77-4533-9746-32a41f632bfe"))
+  (wire (pts (xy 373.38 205.74) (xy 378.46 205.74)) (stroke (width 0) (type default)) (uuid "ad21d747-2a08-449d-9af3-db87ce557613"))
+  (global_label "D1CB" (shape input) (at 378.46 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a5821a14-7ea3-4ea1-98d6-87e124226976"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 365.76 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5987bd3c-cfab-48ab-a8de-a6a0b0e25ad5")
+    (property "Reference" "D29" (at 365.76 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 365.76 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 365.76 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 365.76 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D29") (unit 1))))
+  )
+  (wire (pts (xy 358.14 231.14) (xy 353.06 231.14)) (stroke (width 0) (type default)) (uuid "a5bfa62c-2b0a-4a97-968c-92cfabea7383"))
+  (global_label "+5V" (shape input) (at 353.06 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c014922a-74d3-4145-8379-e00bf155e46c"))
+  (wire (pts (xy 358.14 233.68) (xy 353.06 233.68)) (stroke (width 0) (type default)) (uuid "7de1cfea-8062-43bb-bad7-0aafcc1c87f9"))
+  (global_label "+5V" (shape input) (at 353.06 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2448a012-caf4-41ab-8af3-f059bbaf62c0"))
+  (wire (pts (xy 358.14 236.22) (xy 353.06 236.22)) (stroke (width 0) (type default)) (uuid "50a84689-cacf-49ba-8054-de9425a06db4"))
+  (global_label "+5V" (shape input) (at 353.06 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f9394c78-30ec-43b0-bb32-0b7ccb3681e1"))
+  (wire (pts (xy 373.38 231.14) (xy 378.46 231.14)) (stroke (width 0) (type default)) (uuid "002da825-9004-4972-9896-9ba16e3b3d27"))
+  (global_label "D1CG" (shape input) (at 378.46 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5392e6c8-8621-4a24-8603-b3a71aa498b7"))
+  (wire (pts (xy 373.38 233.68) (xy 378.46 233.68)) (stroke (width 0) (type default)) (uuid "808134c7-e5c0-49ba-8635-f3f1866c426c"))
+  (global_label "D1CR" (shape input) (at 378.46 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ce25b7d8-08cf-465f-ba37-6d1a971d7f21"))
+  (wire (pts (xy 373.38 236.22) (xy 378.46 236.22)) (stroke (width 0) (type default)) (uuid "ee2f6bdf-7582-4cb6-a8db-79a325e45c23"))
+  (global_label "D1CB" (shape input) (at 378.46 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2414d9f1-78dc-4f2f-97be-5e93df703b50"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 365.76 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "bdbb6aa2-f41f-455b-af63-29872f764e81")
+    (property "Reference" "D30" (at 365.76 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 365.76 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 365.76 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 365.76 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D30") (unit 1))))
+  )
+  (wire (pts (xy 358.14 261.62) (xy 353.06 261.62)) (stroke (width 0) (type default)) (uuid "69c9761c-25dc-4641-b932-5f57fa982b43"))
+  (global_label "+5V" (shape input) (at 353.06 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "41b0c5bc-0db4-4977-a6c1-5ec2694d97ff"))
+  (wire (pts (xy 358.14 264.16) (xy 353.06 264.16)) (stroke (width 0) (type default)) (uuid "bfef1055-e01d-439a-8b57-fbb9ff851d20"))
+  (global_label "+5V" (shape input) (at 353.06 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "636b93c1-39cb-4fc4-82f0-440552dfe716"))
+  (wire (pts (xy 358.14 266.70) (xy 353.06 266.70)) (stroke (width 0) (type default)) (uuid "24ed5cd3-e024-414a-adf5-8c9ad9a94f51"))
+  (global_label "+5V" (shape input) (at 353.06 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2871b64f-9eb1-4aa0-9feb-dbe4f46e5ee9"))
+  (wire (pts (xy 373.38 261.62) (xy 378.46 261.62)) (stroke (width 0) (type default)) (uuid "44367a63-533c-4cc7-9df4-a60cdbb0b162"))
+  (global_label "D1CG" (shape input) (at 378.46 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b4203b9e-54e8-4cdc-a3ba-37107a0412e8"))
+  (wire (pts (xy 373.38 264.16) (xy 378.46 264.16)) (stroke (width 0) (type default)) (uuid "a023e360-2475-4285-9479-4a8b59b06635"))
+  (global_label "D1CR" (shape input) (at 378.46 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c051d29d-73f5-40ed-acd7-5a1c81d85d05"))
+  (wire (pts (xy 373.38 266.70) (xy 378.46 266.70)) (stroke (width 0) (type default)) (uuid "78b6eb9d-3bff-4835-a3ce-6cd40af72993"))
+  (global_label "D1CB" (shape input) (at 378.46 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "065fbbdf-c678-4612-801e-18826aaf2248"))
+  (wire (pts (xy 217.17 72.39) (xy 222.25 72.39)) (stroke (width 0) (type default)) (uuid "181c2ba1-9664-4dcc-939f-3b8fc252bc90"))
+  (global_label "D1DR" (shape input) (at 222.25 72.39 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b789a2ef-045c-43e4-bff3-f26e71f4f33a"))
+  (wire (pts (xy 217.17 74.93) (xy 222.25 74.93)) (stroke (width 0) (type default)) (uuid "817c43a5-2cbc-4036-9f20-d35bb1df4a6f"))
+  (global_label "D1DG" (shape input) (at 222.25 74.93 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e5200ac9-9d91-4a62-998e-e54dafb563d0"))
+  (wire (pts (xy 217.17 77.47) (xy 222.25 77.47)) (stroke (width 0) (type default)) (uuid "c853b60b-8585-4ff0-a103-8b38e9a853bc"))
+  (global_label "D1DB" (shape input) (at 222.25 77.47 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fd2fa7dc-61bd-4fa3-bc60-778ea34f58bf"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 396.24 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f0f636d4-9349-437c-8c0e-5478a25402d0")
+    (property "Reference" "D31" (at 396.24 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 396.24 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 396.24 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 396.24 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D31") (unit 1))))
+  )
+  (wire (pts (xy 388.62 200.66) (xy 383.54 200.66)) (stroke (width 0) (type default)) (uuid "12d921cc-f2b0-47c2-ae3e-f1b6ee677f1c"))
+  (global_label "+5V" (shape input) (at 383.54 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ae1c82e-92b5-4d7f-a138-006a653cfef8"))
+  (wire (pts (xy 388.62 203.20) (xy 383.54 203.20)) (stroke (width 0) (type default)) (uuid "94a5e008-4418-4376-9820-1fa120facda3"))
+  (global_label "+5V" (shape input) (at 383.54 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9817330c-79e7-49fb-b0a6-fe9226d1016d"))
+  (wire (pts (xy 388.62 205.74) (xy 383.54 205.74)) (stroke (width 0) (type default)) (uuid "9f76cdda-b47a-4749-8521-b365b5c3b215"))
+  (global_label "+5V" (shape input) (at 383.54 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "68d8cd2e-78cb-4b0f-9cdd-58da3e4b26dc"))
+  (wire (pts (xy 403.86 200.66) (xy 408.94 200.66)) (stroke (width 0) (type default)) (uuid "25f5b67a-82b0-4ed1-b64b-49ae7ed27241"))
+  (global_label "D1DG" (shape input) (at 408.94 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "835dcd5a-3f06-4ca2-9c8d-cf2ef78388ef"))
+  (wire (pts (xy 403.86 203.20) (xy 408.94 203.20)) (stroke (width 0) (type default)) (uuid "1e48d475-00be-487b-92fd-ed39944ce009"))
+  (global_label "D1DR" (shape input) (at 408.94 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "398e1934-e741-41ad-96a4-4ca662394387"))
+  (wire (pts (xy 403.86 205.74) (xy 408.94 205.74)) (stroke (width 0) (type default)) (uuid "19dba270-7d20-4911-bde8-96df5daf3502"))
+  (global_label "D1DB" (shape input) (at 408.94 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7f1e8b9c-83f1-4243-891b-3fda24fd3647"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 396.24 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "da778a06-6d27-4f55-9383-c53538fde069")
+    (property "Reference" "D32" (at 396.24 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 396.24 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 396.24 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 396.24 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D32") (unit 1))))
+  )
+  (wire (pts (xy 388.62 231.14) (xy 383.54 231.14)) (stroke (width 0) (type default)) (uuid "ef2052ff-6dec-4a6d-82f5-e43015c534b6"))
+  (global_label "+5V" (shape input) (at 383.54 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "18cd6bff-71e7-41a8-b062-73ba6de28d77"))
+  (wire (pts (xy 388.62 233.68) (xy 383.54 233.68)) (stroke (width 0) (type default)) (uuid "c02bc4c4-96fb-496d-893f-fe226a68cb6b"))
+  (global_label "+5V" (shape input) (at 383.54 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "848d3817-c652-41ef-97a1-db531f29e654"))
+  (wire (pts (xy 388.62 236.22) (xy 383.54 236.22)) (stroke (width 0) (type default)) (uuid "3b615698-aad1-409b-80a9-b91a3b417319"))
+  (global_label "+5V" (shape input) (at 383.54 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0a0d641d-0b57-4152-9ef6-a1b9e9ce9354"))
+  (wire (pts (xy 403.86 231.14) (xy 408.94 231.14)) (stroke (width 0) (type default)) (uuid "f6e25152-b8bc-401e-b4f5-24ad0c18f838"))
+  (global_label "D1DG" (shape input) (at 408.94 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8a12f689-1bf6-4405-bd48-4c6ce48514ca"))
+  (wire (pts (xy 403.86 233.68) (xy 408.94 233.68)) (stroke (width 0) (type default)) (uuid "74c33dcf-f305-4d00-b065-f4fb1921efa0"))
+  (global_label "D1DR" (shape input) (at 408.94 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e66e2de1-0922-4dc1-bffd-d2d8fa7513a6"))
+  (wire (pts (xy 403.86 236.22) (xy 408.94 236.22)) (stroke (width 0) (type default)) (uuid "ed7d951f-1f3b-4268-b12e-369c4fa44164"))
+  (global_label "D1DB" (shape input) (at 408.94 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "663aa3d5-9a7b-4b09-81ca-7495421160b1"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 396.24 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "b9fc19ad-94f4-444f-8c78-6e31b01b433e")
+    (property "Reference" "D33" (at 396.24 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 396.24 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 396.24 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 396.24 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D33") (unit 1))))
+  )
+  (wire (pts (xy 388.62 261.62) (xy 383.54 261.62)) (stroke (width 0) (type default)) (uuid "8af08fa3-a260-49c9-a3a0-2f09d46f8dc3"))
+  (global_label "+5V" (shape input) (at 383.54 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "552373d4-df68-40d2-b241-090478453832"))
+  (wire (pts (xy 388.62 264.16) (xy 383.54 264.16)) (stroke (width 0) (type default)) (uuid "528bebe8-8b74-43f5-a915-268d0c91e2da"))
+  (global_label "+5V" (shape input) (at 383.54 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "79d81e89-f48c-413f-8239-5ed74a2cdf9e"))
+  (wire (pts (xy 388.62 266.70) (xy 383.54 266.70)) (stroke (width 0) (type default)) (uuid "3ffe45e1-38fe-4347-aa99-abef657a1d5b"))
+  (global_label "+5V" (shape input) (at 383.54 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "42aadc68-5eb1-4a37-95de-c0a9df845e9e"))
+  (wire (pts (xy 403.86 261.62) (xy 408.94 261.62)) (stroke (width 0) (type default)) (uuid "379022e0-e1ca-4be1-a18c-42ec35ab8a9c"))
+  (global_label "D1DG" (shape input) (at 408.94 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e8d76386-5753-4450-972a-9cccb408d11d"))
+  (wire (pts (xy 403.86 264.16) (xy 408.94 264.16)) (stroke (width 0) (type default)) (uuid "41ed9586-e1c7-4982-9b14-2552e4ee1736"))
+  (global_label "D1DR" (shape input) (at 408.94 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4af2fb25-bb99-4c5d-b1d8-18718a97578c"))
+  (wire (pts (xy 403.86 266.70) (xy 408.94 266.70)) (stroke (width 0) (type default)) (uuid "d51e8335-c4c4-4357-b700-6dd073caebef"))
+  (global_label "D1DB" (shape input) (at 408.94 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a658ac0a-20b6-4f50-bd3a-d2bc4304e87b"))
+  (wire (pts (xy 217.17 80.01) (xy 222.25 80.01)) (stroke (width 0) (type default)) (uuid "c6e9ebf0-ccdb-4210-8cca-67ad83102c73"))
+  (global_label "D1ER" (shape input) (at 222.25 80.01 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "77f5721b-5b7f-4bbd-a122-17585cfd65a1"))
+  (wire (pts (xy 217.17 82.55) (xy 222.25 82.55)) (stroke (width 0) (type default)) (uuid "d8cd2941-e7c4-459a-ba76-5cc53b4b888d"))
+  (global_label "D1EG" (shape input) (at 222.25 82.55 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "09ef5b36-1959-451a-9f74-473fd17f8621"))
+  (wire (pts (xy 217.17 85.09) (xy 222.25 85.09)) (stroke (width 0) (type default)) (uuid "3ab8555c-b97d-4e3e-8034-13edc0828a22"))
+  (global_label "D1EB" (shape input) (at 222.25 85.09 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "71ba37c2-4c78-4ec0-b9b6-8f68146cd5b4"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 426.72 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "a1f78800-6dab-43f5-8044-e5b788f73edb")
+    (property "Reference" "D34" (at 426.72 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 426.72 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 426.72 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 426.72 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D34") (unit 1))))
+  )
+  (wire (pts (xy 419.10 200.66) (xy 414.02 200.66)) (stroke (width 0) (type default)) (uuid "746e4009-0e1a-4776-9f7f-647a53fee87f"))
+  (global_label "+5V" (shape input) (at 414.02 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3fcbe925-a99d-4d8d-bbe9-3d98ae89438c"))
+  (wire (pts (xy 419.10 203.20) (xy 414.02 203.20)) (stroke (width 0) (type default)) (uuid "09d14863-c32d-41e1-b388-6650c0774c6f"))
+  (global_label "+5V" (shape input) (at 414.02 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a71cf829-00ea-433c-9129-8d1e9be162b4"))
+  (wire (pts (xy 419.10 205.74) (xy 414.02 205.74)) (stroke (width 0) (type default)) (uuid "193c5061-9112-42bb-9f07-3cd8bd50db7a"))
+  (global_label "+5V" (shape input) (at 414.02 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4cf8473d-5441-49a2-bd91-884eb302de66"))
+  (wire (pts (xy 434.34 200.66) (xy 439.42 200.66)) (stroke (width 0) (type default)) (uuid "3461a2c5-835a-4b67-8b22-bf4e03b95276"))
+  (global_label "D1EG" (shape input) (at 439.42 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a5ea6587-9436-430d-b833-cbf6604968fe"))
+  (wire (pts (xy 434.34 203.20) (xy 439.42 203.20)) (stroke (width 0) (type default)) (uuid "0d3e94b5-24d7-485c-9b57-158e7465ead1"))
+  (global_label "D1ER" (shape input) (at 439.42 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "35222561-f940-4700-b4f1-25b85dbb84b8"))
+  (wire (pts (xy 434.34 205.74) (xy 439.42 205.74)) (stroke (width 0) (type default)) (uuid "b54ba0f3-5a29-4824-9cb3-19b86aed13c3"))
+  (global_label "D1EB" (shape input) (at 439.42 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c6dba23a-0dcc-436c-b3e9-af37704321a5"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 426.72 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "e96bc5d8-8054-4a34-82d1-1e4b482bfacf")
+    (property "Reference" "D35" (at 426.72 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 426.72 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 426.72 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 426.72 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D35") (unit 1))))
+  )
+  (wire (pts (xy 419.10 231.14) (xy 414.02 231.14)) (stroke (width 0) (type default)) (uuid "46ca9733-efb2-483d-9314-3ed176d7b399"))
+  (global_label "+5V" (shape input) (at 414.02 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4d1cd4ea-f25b-40df-ad54-b2b343b464cb"))
+  (wire (pts (xy 419.10 233.68) (xy 414.02 233.68)) (stroke (width 0) (type default)) (uuid "485878e6-245e-4404-9654-affc1ea13088"))
+  (global_label "+5V" (shape input) (at 414.02 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "933aaf63-8d32-4907-9404-188ad6048982"))
+  (wire (pts (xy 419.10 236.22) (xy 414.02 236.22)) (stroke (width 0) (type default)) (uuid "81c090f9-d85e-4409-a2bc-59cb2d4b877a"))
+  (global_label "+5V" (shape input) (at 414.02 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "60be08f2-22b0-4b28-a58e-de3a5c630348"))
+  (wire (pts (xy 434.34 231.14) (xy 439.42 231.14)) (stroke (width 0) (type default)) (uuid "178f3d83-6366-43c6-9cd5-abb7458d4bba"))
+  (global_label "D1EG" (shape input) (at 439.42 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "54467632-9073-4d73-a84b-26d5f3335d5e"))
+  (wire (pts (xy 434.34 233.68) (xy 439.42 233.68)) (stroke (width 0) (type default)) (uuid "108b049b-7941-4b7f-af31-db8bc9db558e"))
+  (global_label "D1ER" (shape input) (at 439.42 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ffd7d957-3635-472d-b4fb-e4d5ed531dd0"))
+  (wire (pts (xy 434.34 236.22) (xy 439.42 236.22)) (stroke (width 0) (type default)) (uuid "7b161b4d-c963-4a6d-a8b8-ec1461149b75"))
+  (global_label "D1EB" (shape input) (at 439.42 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3672443e-06af-4618-8203-13f52a75b55a"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 426.72 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7cc57314-098d-4ab3-9690-0007507dc509")
+    (property "Reference" "D36" (at 426.72 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 426.72 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 426.72 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 426.72 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D36") (unit 1))))
+  )
+  (wire (pts (xy 419.10 261.62) (xy 414.02 261.62)) (stroke (width 0) (type default)) (uuid "e3e9fdf3-ad8c-4de2-b123-9b17271c7026"))
+  (global_label "+5V" (shape input) (at 414.02 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f33fcf9e-8da6-49de-a0fc-0e0bf6f377df"))
+  (wire (pts (xy 419.10 264.16) (xy 414.02 264.16)) (stroke (width 0) (type default)) (uuid "32ac2c6b-fcf9-49a4-ac16-74da15799fe2"))
+  (global_label "+5V" (shape input) (at 414.02 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e0585d6f-2bc2-4968-8e65-9a282b1212ff"))
+  (wire (pts (xy 419.10 266.70) (xy 414.02 266.70)) (stroke (width 0) (type default)) (uuid "efa5faaa-c44d-43b3-8e5e-42e5c639f20e"))
+  (global_label "+5V" (shape input) (at 414.02 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2615f359-79fc-46e6-88d2-499f81843f40"))
+  (wire (pts (xy 434.34 261.62) (xy 439.42 261.62)) (stroke (width 0) (type default)) (uuid "46313d35-9393-41af-aea5-2cca7d642da6"))
+  (global_label "D1EG" (shape input) (at 439.42 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d26ff0e0-9d8b-448f-aa5f-75ab533ad7e9"))
+  (wire (pts (xy 434.34 264.16) (xy 439.42 264.16)) (stroke (width 0) (type default)) (uuid "93a80a66-62ad-4fa0-9e2e-b1378d0580a5"))
+  (global_label "D1ER" (shape input) (at 439.42 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3874e8cb-f020-4cb4-80b8-c5a2448d784d"))
+  (wire (pts (xy 434.34 266.70) (xy 439.42 266.70)) (stroke (width 0) (type default)) (uuid "1576114b-8944-441b-82a0-e505487e60a6"))
+  (global_label "D1EB" (shape input) (at 439.42 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6c9ca8f2-2d8d-44b4-a389-cd009ad7545e"))
+  (wire (pts (xy 217.17 87.63) (xy 222.25 87.63)) (stroke (width 0) (type default)) (uuid "eb1085f9-c330-4c30-a5b6-129ed2978e4d"))
+  (global_label "D1FR" (shape input) (at 222.25 87.63 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "69aeb01a-64a1-4b80-87a3-e48b78404fbf"))
+  (wire (pts (xy 217.17 90.17) (xy 222.25 90.17)) (stroke (width 0) (type default)) (uuid "d1bdfe5c-05c1-4bcb-b779-c289df7a0cb0"))
+  (global_label "D1FG" (shape input) (at 222.25 90.17 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0beabcd0-421e-4301-96ad-5724a8d568a4"))
+  (wire (pts (xy 217.17 92.71) (xy 222.25 92.71)) (stroke (width 0) (type default)) (uuid "7f66704d-670c-4c0b-a3e2-3ba3fb8f2d1b"))
+  (global_label "D1FB" (shape input) (at 222.25 92.71 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "93c472b7-6c5d-4088-b795-c7d08298820d"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 457.20 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "dc12d082-198e-4596-8347-14fb0b30a99f")
+    (property "Reference" "D37" (at 457.20 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 457.20 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 457.20 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 457.20 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D37") (unit 1))))
+  )
+  (wire (pts (xy 449.58 200.66) (xy 444.50 200.66)) (stroke (width 0) (type default)) (uuid "963d3a30-18db-445f-9db0-d0b71a183d4d"))
+  (global_label "+5V" (shape input) (at 444.50 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5b1e98c9-73d5-479c-8466-1f65a92a43ab"))
+  (wire (pts (xy 449.58 203.20) (xy 444.50 203.20)) (stroke (width 0) (type default)) (uuid "ecff256b-2aa3-4486-bd8c-3b050bdce1c7"))
+  (global_label "+5V" (shape input) (at 444.50 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0c4947f5-b822-45fe-b7b7-b3c4055043bf"))
+  (wire (pts (xy 449.58 205.74) (xy 444.50 205.74)) (stroke (width 0) (type default)) (uuid "bfdb81f2-e61d-4f2b-9d7e-a7b2f3a70a6d"))
+  (global_label "+5V" (shape input) (at 444.50 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "53288ebd-ff8e-4ecf-b285-0d141b08f4cf"))
+  (wire (pts (xy 464.82 200.66) (xy 469.90 200.66)) (stroke (width 0) (type default)) (uuid "7981f58a-31e9-483a-a8b0-287d7f741b2b"))
+  (global_label "D1FG" (shape input) (at 469.90 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e8cb2eae-ce9c-4c6b-b2fb-8342365ca66e"))
+  (wire (pts (xy 464.82 203.20) (xy 469.90 203.20)) (stroke (width 0) (type default)) (uuid "808d2a82-6684-4339-8ece-f70e8ef1c95c"))
+  (global_label "D1FR" (shape input) (at 469.90 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e8d82efe-8304-4c7b-97aa-e0e6c49eed44"))
+  (wire (pts (xy 464.82 205.74) (xy 469.90 205.74)) (stroke (width 0) (type default)) (uuid "32ad4991-2b8f-4776-b701-60f963b3de78"))
+  (global_label "D1FB" (shape input) (at 469.90 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1cbf86cc-e1a4-4ebf-9135-dc2af0d7be2a"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 457.20 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8972e4e7-6174-4ed2-ac1f-952308ba5903")
+    (property "Reference" "D38" (at 457.20 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 457.20 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 457.20 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 457.20 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D38") (unit 1))))
+  )
+  (wire (pts (xy 449.58 231.14) (xy 444.50 231.14)) (stroke (width 0) (type default)) (uuid "4dfaa32a-efbf-4e15-af80-1a0672a0df6a"))
+  (global_label "+5V" (shape input) (at 444.50 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "35926a64-551f-42fc-9322-4ef06af5b85f"))
+  (wire (pts (xy 449.58 233.68) (xy 444.50 233.68)) (stroke (width 0) (type default)) (uuid "dda0da79-0f3d-41c7-ae41-4a2bda20beb1"))
+  (global_label "+5V" (shape input) (at 444.50 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5d251423-c514-4d0b-a488-05cbf431518c"))
+  (wire (pts (xy 449.58 236.22) (xy 444.50 236.22)) (stroke (width 0) (type default)) (uuid "abc7b31c-c207-4adb-9990-cc15d307366a"))
+  (global_label "+5V" (shape input) (at 444.50 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1f306d38-8809-4635-82dd-d174190e23c7"))
+  (wire (pts (xy 464.82 231.14) (xy 469.90 231.14)) (stroke (width 0) (type default)) (uuid "695f2d75-4938-4409-86e2-78da2f17b4bb"))
+  (global_label "D1FG" (shape input) (at 469.90 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1d9d08bc-b4a1-4fec-bb2b-93a297c6cd13"))
+  (wire (pts (xy 464.82 233.68) (xy 469.90 233.68)) (stroke (width 0) (type default)) (uuid "90b77291-2a1e-4bd8-b706-181abfb5dd13"))
+  (global_label "D1FR" (shape input) (at 469.90 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fb9ae695-0350-4462-bbfa-ac6d2f6ba838"))
+  (wire (pts (xy 464.82 236.22) (xy 469.90 236.22)) (stroke (width 0) (type default)) (uuid "229e89aa-21ba-4ff9-8388-2a4e9afd96f8"))
+  (global_label "D1FB" (shape input) (at 469.90 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "afc90130-3178-4557-966b-1729ba8924cf"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 457.20 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ae337cbb-fbbe-4e82-a545-be1994f2beb6")
+    (property "Reference" "D39" (at 457.20 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 457.20 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 457.20 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 457.20 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D39") (unit 1))))
+  )
+  (wire (pts (xy 449.58 261.62) (xy 444.50 261.62)) (stroke (width 0) (type default)) (uuid "173c60a3-396a-4f87-b29b-de7621727861"))
+  (global_label "+5V" (shape input) (at 444.50 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bf82577d-b8a8-42e8-96fc-2d8a64dc6bd0"))
+  (wire (pts (xy 449.58 264.16) (xy 444.50 264.16)) (stroke (width 0) (type default)) (uuid "284ead36-0860-439b-9158-ffacf416faa3"))
+  (global_label "+5V" (shape input) (at 444.50 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "929ba260-20b1-4ba7-afd0-ee2a5dfd5575"))
+  (wire (pts (xy 449.58 266.70) (xy 444.50 266.70)) (stroke (width 0) (type default)) (uuid "cf6c2324-2ab1-4fc5-b4bb-ad3afaa9d62e"))
+  (global_label "+5V" (shape input) (at 444.50 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7bf89a70-1c65-4adb-bca1-bf97d0d302b6"))
+  (wire (pts (xy 464.82 261.62) (xy 469.90 261.62)) (stroke (width 0) (type default)) (uuid "d17b2676-f46a-4d32-81ec-8bf62042a13d"))
+  (global_label "D1FG" (shape input) (at 469.90 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e721d255-6947-4011-a8d7-d7219cf45d24"))
+  (wire (pts (xy 464.82 264.16) (xy 469.90 264.16)) (stroke (width 0) (type default)) (uuid "8d9e59e8-9c0a-4640-97a3-7e83a0af17d0"))
+  (global_label "D1FR" (shape input) (at 469.90 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e0140f03-d309-4864-9571-df70dfb54a28"))
+  (wire (pts (xy 464.82 266.70) (xy 469.90 266.70)) (stroke (width 0) (type default)) (uuid "cdc90c7f-8509-48c0-8959-464325e85780"))
+  (global_label "D1FB" (shape input) (at 469.90 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "362b3a00-a188-4286-93fb-04c445018af8"))
+  (wire (pts (xy 217.17 95.25) (xy 222.25 95.25)) (stroke (width 0) (type default)) (uuid "3ced68bc-776a-41b2-a67d-0f3f81b9166b"))
+  (global_label "D1GR" (shape input) (at 222.25 95.25 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f52b90e7-abe5-417a-8047-b924c4319aee"))
+  (wire (pts (xy 217.17 97.79) (xy 222.25 97.79)) (stroke (width 0) (type default)) (uuid "bc8f0075-6fe6-4970-844f-ed37adfc34ff"))
+  (global_label "D1GG" (shape input) (at 222.25 97.79 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e56d8320-3be2-4908-a177-4f854b667430"))
+  (wire (pts (xy 217.17 100.33) (xy 222.25 100.33)) (stroke (width 0) (type default)) (uuid "9b88e0c4-de4a-4a57-b911-f47709ee3f1b"))
+  (global_label "D1GB" (shape input) (at 222.25 100.33 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a1f8b049-2a39-4735-8b56-976e261e32c2"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 487.68 203.20 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ff6745c8-2e96-4748-92a0-dcdaecb29d4e")
+    (property "Reference" "D40" (at 487.68 198.12 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 487.68 208.28 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 487.68 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 487.68 203.20 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D40") (unit 1))))
+  )
+  (wire (pts (xy 480.06 200.66) (xy 474.98 200.66)) (stroke (width 0) (type default)) (uuid "1b0e605d-ae4c-4248-8b65-b097d65386ef"))
+  (global_label "+5V" (shape input) (at 474.98 200.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f6bfa6c6-2d61-40e8-a7c0-bfe1f65465d0"))
+  (wire (pts (xy 480.06 203.20) (xy 474.98 203.20)) (stroke (width 0) (type default)) (uuid "ebfdb9e0-1add-4439-a1a8-5dde5ed591f8"))
+  (global_label "+5V" (shape input) (at 474.98 203.20 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2dbff555-8740-41ab-b0da-acf37ff07002"))
+  (wire (pts (xy 480.06 205.74) (xy 474.98 205.74)) (stroke (width 0) (type default)) (uuid "1364a876-ea10-4146-9bfd-93b684e55f5a"))
+  (global_label "+5V" (shape input) (at 474.98 205.74 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9e6ef7e9-a172-4b49-9b02-8b29309894ae"))
+  (wire (pts (xy 495.30 200.66) (xy 500.38 200.66)) (stroke (width 0) (type default)) (uuid "87f1471b-0067-4b43-b570-443df77b70aa"))
+  (global_label "D1GG" (shape input) (at 500.38 200.66 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "20750a61-9deb-4ced-8fdc-24f5d7ec0861"))
+  (wire (pts (xy 495.30 203.20) (xy 500.38 203.20)) (stroke (width 0) (type default)) (uuid "e4ca8e5c-6d81-4c67-b34f-229a6f480927"))
+  (global_label "D1GR" (shape input) (at 500.38 203.20 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "401c1925-72d6-464a-93e1-dd2a6a2efc35"))
+  (wire (pts (xy 495.30 205.74) (xy 500.38 205.74)) (stroke (width 0) (type default)) (uuid "68d8a6f4-9f05-4545-ac8c-798136164c25"))
+  (global_label "D1GB" (shape input) (at 500.38 205.74 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1ac0a8f9-7445-47e9-8d43-51eba0528a24"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 487.68 233.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0786a8f2-86ae-48d3-bc73-e0757677d609")
+    (property "Reference" "D41" (at 487.68 228.60 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 487.68 238.76 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 487.68 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 487.68 233.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D41") (unit 1))))
+  )
+  (wire (pts (xy 480.06 231.14) (xy 474.98 231.14)) (stroke (width 0) (type default)) (uuid "2ab46be8-c706-4aff-b9a9-16f9483ced0b"))
+  (global_label "+5V" (shape input) (at 474.98 231.14 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b02ba86b-a481-4426-a6ff-1dbd51e6a52d"))
+  (wire (pts (xy 480.06 233.68) (xy 474.98 233.68)) (stroke (width 0) (type default)) (uuid "2a05a2b3-8221-46ed-b796-320b12db2518"))
+  (global_label "+5V" (shape input) (at 474.98 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fbb95ec0-5627-4795-9c76-58a6430e885d"))
+  (wire (pts (xy 480.06 236.22) (xy 474.98 236.22)) (stroke (width 0) (type default)) (uuid "f22839d0-7406-4170-a711-17201f564257"))
+  (global_label "+5V" (shape input) (at 474.98 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "508e6c12-7de5-4a38-b6b4-7ca2ec39b3d2"))
+  (wire (pts (xy 495.30 231.14) (xy 500.38 231.14)) (stroke (width 0) (type default)) (uuid "de6d1da1-7b80-409a-b9ef-c2bd97125364"))
+  (global_label "D1GG" (shape input) (at 500.38 231.14 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a631b9e3-eaef-494b-bd1b-8801d9267724"))
+  (wire (pts (xy 495.30 233.68) (xy 500.38 233.68)) (stroke (width 0) (type default)) (uuid "d3b3def9-88b3-4917-9cea-f5c982f3ecba"))
+  (global_label "D1GR" (shape input) (at 500.38 233.68 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "23e092b4-0611-43c5-8579-55781db1e6cc"))
+  (wire (pts (xy 495.30 236.22) (xy 500.38 236.22)) (stroke (width 0) (type default)) (uuid "f9e4b5bd-e2fd-4ff4-a1ea-c8da1782425f"))
+  (global_label "D1GB" (shape input) (at 500.38 236.22 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "648836ea-f5f9-4396-83a9-dbc38a5055cf"))
+  (symbol (lib_id "nightclock:LED_RGB_6") (at 487.68 264.16 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0a265131-e0f4-4249-b3d8-67ad6842ee8c")
+    (property "Reference" "D42" (at 487.68 259.08 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "TC5050RGB" (at 487.68 269.24 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_RGB_5050-6" (at 487.68 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 487.68 264.16 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "D42") (unit 1))))
+  )
+  (wire (pts (xy 480.06 261.62) (xy 474.98 261.62)) (stroke (width 0) (type default)) (uuid "507923cc-8f21-4d51-a0e7-4f066b613c1c"))
+  (global_label "+5V" (shape input) (at 474.98 261.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1b65ad67-e6b8-4ec6-91bc-2012e297d010"))
+  (wire (pts (xy 480.06 264.16) (xy 474.98 264.16)) (stroke (width 0) (type default)) (uuid "a9c058d7-0f50-420e-8de7-604d04351c68"))
+  (global_label "+5V" (shape input) (at 474.98 264.16 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "49f6b080-372e-4ea2-99c9-a415dc3a4d57"))
+  (wire (pts (xy 480.06 266.70) (xy 474.98 266.70)) (stroke (width 0) (type default)) (uuid "3bdbe093-f09d-4e94-b338-ee7c70d565d4"))
+  (global_label "+5V" (shape input) (at 474.98 266.70 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6f5a8f33-8657-4864-89b8-08fb18c3e54c"))
+  (wire (pts (xy 495.30 261.62) (xy 500.38 261.62)) (stroke (width 0) (type default)) (uuid "09a7f9ac-4674-4831-848c-f2204bde7961"))
+  (global_label "D1GG" (shape input) (at 500.38 261.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ad2f90a6-48e6-4cb7-a188-bbf10e7c7edb"))
+  (wire (pts (xy 495.30 264.16) (xy 500.38 264.16)) (stroke (width 0) (type default)) (uuid "23badef0-c067-42a8-801e-7a449ede99c2"))
+  (global_label "D1GR" (shape input) (at 500.38 264.16 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "70312d25-be93-4d24-8c88-16f3b80185d5"))
+  (wire (pts (xy 495.30 266.70) (xy 500.38 266.70)) (stroke (width 0) (type default)) (uuid "a18bf4b0-54e3-4850-a195-abd20ee037a6"))
+  (global_label "D1GB" (shape input) (at 500.38 266.70 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8268e07e-60f7-4b69-9b82-12296e4689ff"))
+  (no_connect (at 217.17 102.87) (uuid "bce1ccc8-9f26-4c5e-b2f5-b7930f7503ed"))
+  (no_connect (at 217.17 105.41) (uuid "c27a7c85-0184-4f28-ae76-1f1873ed9fba"))
+  (no_connect (at 217.17 107.95) (uuid "dfc39679-4ba7-4f85-ab5d-9b504b4113bf"))
+  (symbol (lib_id "power:PWR_FLAG") (at 39.37 30.48 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "547f5880-8687-4b9b-9310-d10235e5474b")
+    (property "Reference" "#FLG01" (at 39.37 25.40 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG" (at 39.37 35.56 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 39.37 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 39.37 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#FLG01") (unit 1))))
+  )
+  (wire (pts (xy 39.37 30.48) (xy 44.45 30.48)) (stroke (width 0) (type default)) (uuid "eb2e8660-07ea-4a78-bb30-4dd92fa1517b"))
+  (global_label "+5V" (shape input) (at 44.45 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8c889d41-d9fa-4f6a-bb04-5542d2feabc3"))
+  (symbol (lib_id "power:PWR_FLAG") (at 69.85 30.48 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f2e5069b-0f3b-4923-ad33-f425b71b2cbb")
+    (property "Reference" "#FLG02" (at 69.85 25.40 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG" (at 69.85 35.56 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 69.85 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 69.85 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#FLG02") (unit 1))))
+  )
+  (wire (pts (xy 69.85 30.48) (xy 74.93 30.48)) (stroke (width 0) (type default)) (uuid "2d9e9116-aaeb-4f89-b7a7-09b2c4217090"))
+  (global_label "+3V3" (shape input) (at 74.93 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e91b9f1f-37d8-471e-83c6-009b7a673d01"))
+  (symbol (lib_id "power:PWR_FLAG") (at 100.33 30.48 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4fa19a10-fb89-4220-93cb-9ae8100aeca1")
+    (property "Reference" "#FLG03" (at 100.33 25.40 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG" (at 100.33 35.56 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 100.33 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 100.33 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#FLG03") (unit 1))))
+  )
+  (wire (pts (xy 100.33 30.48) (xy 105.41 30.48)) (stroke (width 0) (type default)) (uuid "d45dcfd2-e2de-4ea2-aaa4-2e32a71a6780"))
+  (global_label "GND" (shape input) (at 105.41 30.48 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f6f20f30-c37d-481d-a519-9dc858477b42"))
+  (symbol (lib_id "power:GND") (at 39.37 44.45 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "02b0e0cb-0f78-4dce-ab5b-80f44b5c49f7")
+    (property "Reference" "#PWR01" (at 39.37 39.37 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "GND" (at 39.37 49.53 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 39.37 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 39.37 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#PWR01") (unit 1))))
+  )
+  (wire (pts (xy 39.37 44.45) (xy 44.45 44.45)) (stroke (width 0) (type default)) (uuid "0262c403-6cb6-409d-ae46-950bc1ac9c42"))
+  (global_label "GND" (shape input) (at 44.45 44.45 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c4b81303-d6ba-4564-a3f8-54dda424a2c5"))
+  (symbol (lib_id "power:+5V") (at 69.85 44.45 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7163cc65-7feb-4222-86e2-864d2ac26dce")
+    (property "Reference" "#PWR02" (at 69.85 39.37 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "+5V" (at 69.85 49.53 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 69.85 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 69.85 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#PWR02") (unit 1))))
+  )
+  (wire (pts (xy 69.85 44.45) (xy 74.93 44.45)) (stroke (width 0) (type default)) (uuid "11492713-ada3-41fd-af8b-b799e83b900c"))
+  (global_label "+5V" (shape input) (at 74.93 44.45 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bfda7db9-c875-4df2-a8c2-be966d1bc09a"))
+  (symbol (lib_id "power:+3V3") (at 100.33 44.45 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2158468c-e4db-4db9-ade4-49f26c4c408d")
+    (property "Reference" "#PWR03" (at 100.33 39.37 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Value" "+3V3" (at 100.33 49.53 0)
+      (effects (font (size 1.27 1.27))))
+    (property "Footprint" "" (at 100.33 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "" (at 100.33 44.45 0)
+      (effects (font (size 1.27 1.27)) (hide yes)))
+    (instances (project "nightclock" (path "/" (reference "#PWR03") (unit 1))))
+  )
+  (wire (pts (xy 100.33 44.45) (xy 105.41 44.45)) (stroke (width 0) (type default)) (uuid "43d2dbab-e089-4a74-855e-929c3ac0e2b1"))
+  (global_label "+3V3" (shape input) (at 105.41 44.45 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "058c4aef-f840-47ac-aa92-dd46f89684e0"))
+  (sheet_instances (path "/" (page "1")))
+)

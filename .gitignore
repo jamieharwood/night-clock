@@ -1,0 +1,5 @@
+firmware/.pio/
+firmware/native_tests
+**/__pycache__/
+*.kicad_prl
+hardware/**/cpl_raw.csv
